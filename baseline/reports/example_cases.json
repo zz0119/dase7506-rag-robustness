@@ -1,0 +1,92 @@
+[
+  {
+    "category": "exact_match",
+    "question_id": "5a8c7232554299585d9e36a6",
+    "question": "What is a Southern European island country that was home to an airline pilot who flew the CASA-212-200 Aviocar before retiring in 2008 for health reasons? ",
+    "model_answer": "Malta",
+    "reference": "Malta",
+    "em": 1.0,
+    "f1": 1.0,
+    "note": "Metric-based selection only; semantic causes require reading the passages."
+  },
+  {
+    "category": "exact_match",
+    "question_id": "5ae138d855429920d523432d",
+    "question": "Who is the star of the 2003 comedy that has a single from Candycoatedwaterdrops on its soundtrack?",
+    "model_answer": "Jim Carrey",
+    "reference": "Jim Carrey",
+    "em": 1.0,
+    "f1": 1.0,
+    "note": "Metric-based selection only; semantic causes require reading the passages."
+  },
+  {
+    "category": "exact_match",
+    "question_id": "5a7b443c5542992d025e67ce",
+    "question": "Who was the director behind the Cirque du Soleil show in Las Vegas that was first performed on December 25, 1993?",
+    "model_answer": "Franco Dragone",
+    "reference": "Franco Dragone",
+    "em": 1.0,
+    "f1": 1.0,
+    "note": "Metric-based selection only; semantic causes require reading the passages."
+  },
+  {
+    "category": "partial_overlap",
+    "question_id": "5ac38bf355429939154137ba",
+    "question": "William McGrath was a loyalist from Northern Ireland, and was known for opposing what? ",
+    "model_answer": "opposing a united Ireland",
+    "reference": "united Ireland",
+    "em": 0.0,
+    "f1": 0.8,
+    "note": "Metric-based selection only; semantic causes require reading the passages."
+  },
+  {
+    "category": "partial_overlap",
+    "question_id": "5a77a9df55429967ab10521c",
+    "question": "What British novelist born in November 1898 wrote Surprised by Joy: The Shape of My Early Life?",
+    "model_answer": "C. S. Lewis",
+    "reference": "Clive Staples Lewis",
+    "em": 0.0,
+    "f1": 0.3333333333333333,
+    "note": "Metric-based selection only; semantic causes require reading the passages."
+  },
+  {
+    "category": "partial_overlap",
+    "question_id": "5adbfffb5542994650320c39",
+    "question": "The McKinley Tariff was framed by the representative who was later assassinated in what month?",
+    "model_answer": "September",
+    "reference": "September 1901",
+    "em": 0.0,
+    "f1": 0.6666666666666666,
+    "note": "Metric-based selection only; semantic causes require reading the passages."
+  },
+  {
+    "category": "zero_overlap",
+    "question_id": "5ab91799554299753720f6ea",
+    "question": "When did the third international spin off of Pawn Stars debut?",
+    "model_answer": "Cannot determine",
+    "reference": "26 August 2013",
+    "em": 0.0,
+    "f1": 0.0,
+    "note": "Metric-based selection only; semantic causes require reading the passages."
+  },
+  {
+    "category": "zero_overlap",
+    "question_id": "5a7d32af55429907fabef0ca",
+    "question": "Straight to Hell was the first ever country music release to merit this what organization's Parental Advisory label?",
+    "model_answer": "Parental Advisory",
+    "reference": "Recording Industry Association of America",
+    "em": 0.0,
+    "f1": 0.0,
+    "note": "Metric-based selection only; semantic causes require reading the passages."
+  },
+  {
+    "category": "zero_overlap",
+    "question_id": "5a7280105542994cef4bc2e4",
+    "question": "Indie studio Jumpship developed what puzzle-platform video game released in July 2010?",
+    "model_answer": "Inside",
+    "reference": "Limbo",
+    "em": 0.0,
+    "f1": 0.0,
+    "note": "Metric-based selection only; semantic causes require reading the passages."
+  }
+]

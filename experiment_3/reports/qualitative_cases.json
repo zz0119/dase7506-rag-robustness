@@ -1,0 +1,194 @@
+[
+  {
+    "case": "rank_improves_em",
+    "question_id": "5a728fbd5542992359bc30f8",
+    "variant_id": "5a728fbd5542992359bc30f8__d4__middle",
+    "question": "Who was convicted of murdering the director of Schoolboy Crush?",
+    "noise_count": 4,
+    "gold_answer": "Harlow Cuadra and Joseph Kerekes",
+    "evidence_paragraph_ids": [
+      "p08",
+      "p01"
+    ],
+    "candidate_titles": {
+      "p03": "Randy Roth",
+      "p02": "Halftime (song)",
+      "p08": "Schoolboy Crush (film)",
+      "p01": "Bryan Kocis",
+      "p05": "School Boy Crush",
+      "p07": "Louise Peete"
+    },
+    "methods": {
+      "concat": {
+        "answer_text": "Randy Roth",
+        "final_paragraph_ids": [
+          "p03",
+          "p02",
+          "p08",
+          "p01",
+          "p05",
+          "p07"
+        ],
+        "input_tokens": 840,
+        "em": 0.0,
+        "f1": 0.0,
+        "complete_support_retained": true
+      },
+      "rank_all": {
+        "answer_text": "Harlow Cuadra and Joseph Kerekes",
+        "final_paragraph_ids": [
+          "p07",
+          "p01",
+          "p08",
+          "p03",
+          "p05",
+          "p02"
+        ],
+        "input_tokens": 840,
+        "em": 1.0,
+        "f1": 1.0,
+        "complete_support_retained": true
+      },
+      "top_k": {
+        "answer_text": "Cannot determine",
+        "final_paragraph_ids": [
+          "p07",
+          "p01",
+          "p08"
+        ],
+        "input_tokens": 454,
+        "em": 0.0,
+        "f1": 0.0,
+        "complete_support_retained": true
+      }
+    }
+  },
+  {
+    "case": "top_k_improves_em",
+    "question_id": "5a7b23d355429931da12c9f1",
+    "variant_id": "5a7b23d355429931da12c9f1__d2__middle",
+    "question": "Who has been making music long Eric Gaffney or Pearl Jam?",
+    "noise_count": 2,
+    "gold_answer": "Eric Gaffney",
+    "evidence_paragraph_ids": [
+      "p02",
+      "p05"
+    ],
+    "candidate_titles": {
+      "p06": "Daughter (song)",
+      "p02": "Eric Gaffney",
+      "p05": "Pearl Jam",
+      "p08": "Backspacer"
+    },
+    "methods": {
+      "concat": {
+        "answer_text": "Pearl Jam",
+        "final_paragraph_ids": [
+          "p06",
+          "p02",
+          "p05",
+          "p08"
+        ],
+        "input_tokens": 777,
+        "em": 0.0,
+        "f1": 0.0,
+        "complete_support_retained": true
+      },
+      "rank_all": {
+        "answer_text": "Eric Gaffney",
+        "final_paragraph_ids": [
+          "p02",
+          "p05",
+          "p08",
+          "p06"
+        ],
+        "input_tokens": 777,
+        "em": 1.0,
+        "f1": 1.0,
+        "complete_support_retained": true
+      },
+      "top_k": {
+        "answer_text": "Eric Gaffney",
+        "final_paragraph_ids": [
+          "p02",
+          "p05",
+          "p08"
+        ],
+        "input_tokens": 593,
+        "em": 1.0,
+        "f1": 1.0,
+        "complete_support_retained": true
+      }
+    }
+  },
+  {
+    "case": "top_k_drops_support_and_loses_em",
+    "question_id": "5a74524455429979e28828f6",
+    "variant_id": "5a74524455429979e28828f6__d6__middle",
+    "question": "which star of Hwarang: The Poet Warrior Youth was born on November 16, 1991 ?",
+    "noise_count": 6,
+    "gold_answer": "Park Hyung-Sik",
+    "evidence_paragraph_ids": [
+      "p07",
+      "p01"
+    ],
+    "candidate_titles": {
+      "p03": "James Fraser Mustard",
+      "p08": "Youth Engagement Summit",
+      "p02": "C'Mon (Kesha song)",
+      "p07": "Park Hyung-sik",
+      "p01": "Hwarang: The Poet Warrior Youth",
+      "p05": "Ruth May Fox",
+      "p06": "Cyclone Tia",
+      "p04": "The Ultimate Warrior"
+    },
+    "methods": {
+      "concat": {
+        "answer_text": "Park Hyung-sik",
+        "final_paragraph_ids": [
+          "p03",
+          "p08",
+          "p02",
+          "p07",
+          "p01",
+          "p05",
+          "p06",
+          "p04"
+        ],
+        "input_tokens": 1383,
+        "em": 1.0,
+        "f1": 1.0,
+        "complete_support_retained": true
+      },
+      "rank_all": {
+        "answer_text": "Park Seo-joon",
+        "final_paragraph_ids": [
+          "p01",
+          "p05",
+          "p04",
+          "p08",
+          "p06",
+          "p02",
+          "p07",
+          "p03"
+        ],
+        "input_tokens": 1383,
+        "em": 0.0,
+        "f1": 0.5,
+        "complete_support_retained": true
+      },
+      "top_k": {
+        "answer_text": "Cannot determine",
+        "final_paragraph_ids": [
+          "p01",
+          "p05",
+          "p04"
+        ],
+        "input_tokens": 450,
+        "em": 0.0,
+        "f1": 0.0,
+        "complete_support_retained": false
+      }
+    }
+  }
+]

@@ -1,0 +1,11 @@
+﻿question_id,variant_id,noise_count,initial_position,method,answer_text,reference_answer,em,f1,input_tokens,output_tokens,elapsed_seconds,status,type,complete_support_retained
+5ab83d595542990e739ec886,5ab83d595542990e739ec886__d0__begin,0,begin,concat,a family member,a family member,1.0,1.0,327,4,6.758916200000158,ok,bridge,True
+5ae4818f5542995ad6573d5b,5ae4818f5542995ad6573d5b__d0__begin,0,begin,concat,Pippa,Piper,0.0,0.0,366,4,7.238697600000023,ok,bridge,True
+5a80b52f554299485f5986d6,5a80b52f554299485f5986d6__d0__begin,0,begin,concat,Jonathan Demme,"Heywood ""Woody"" Allen",0.0,0.0,420,4,8.383674400000018,ok,bridge,True
+5a8a573355429970aeb7029a,5a8a573355429970aeb7029a__d0__begin,0,begin,concat,Matildas,Australian women's national soccer team,0.0,0.0,269,4,5.857916599999953,ok,bridge,True
+5a7ca95b55429935c91b5287,5a7ca95b55429935c91b5287__d0__begin,0,begin,concat,Cannot determine,Owen Wister,0.0,0.0,284,3,5.793834399999923,ok,comparison,True
+5ae2e06d55429928c4239521,5ae2e06d55429928c4239521__d0__begin,0,begin,concat,Tennis,tennis player,0.0,0.6666666666666666,295,3,5.699609799999962,ok,comparison,True
+5adc760c5542994650320d11,5adc760c5542994650320d11__d0__begin,0,begin,concat,Willem Dafoe and Charlotte Gainsbourg,Willem Dafoe,0.0,0.5714285714285715,457,11,9.300066600000036,ok,bridge,True
+5ae4d3a55542990ba0bbb164,5ae4d3a55542990ba0bbb164__d0__begin,0,begin,concat,Dewey Lake Monster,Dewey Lake Monster,1.0,1.0,262,6,5.6511679999998705,ok,bridge,True
+5ae4903855429913cc2044a0,5ae4903855429913cc2044a0__d0__begin,0,begin,concat,Both Woodstock and American Dream are documentary films.,documentary film,0.0,0.2,192,11,4.700688899999932,ok,comparison,True
+5ac05fb55542997d64295a0b,5ac05fb55542997d64295a0b__d0__begin,0,begin,concat,Icahn Enterprises,Icahn Enterprises L.P.,0.0,0.8,314,5,6.681313000000046,ok,bridge,True

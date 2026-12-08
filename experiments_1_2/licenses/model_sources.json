@@ -1,0 +1,14 @@
+{
+  "Qwen_APACHE_LICENSE.txt": {
+    "url": "https://huggingface.co/Qwen/Qwen3-4B-GGUF/raw/bc640142c66e1fdd12af0bd68f40445458f3869b/LICENSE",
+    "sha256": "5de36594c10839788a8c589443a8ef9d8b8d17c65a1b5807206ae037fc36c6bd"
+  },
+  "llama_cpp_MIT_LICENSE.txt": {
+    "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/b12973/LICENSE",
+    "sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d"
+  },
+  "Qwen_MODEL_CARD.md": {
+    "url": "https://huggingface.co/Qwen/Qwen3-4B-GGUF/raw/bc640142c66e1fdd12af0bd68f40445458f3869b/README.md",
+    "sha256": "f7b7cbdbeab2a25b55e92cf160c035287374253b13af7ea2d5178847f6f8537e"
+  }
+}

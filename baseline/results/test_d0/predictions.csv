@@ -1,0 +1,201 @@
+﻿question_id,variant_id,noise_count,initial_position,method,answer_text,reference_answer,em,f1,input_tokens,output_tokens,elapsed_seconds,status,type,complete_support_retained
+5a8c7232554299585d9e36a6,5a8c7232554299585d9e36a6__d0__begin,0,begin,concat,Malta,Malta,1.0,1.0,387,3,9.399293800000123,ok,bridge,True
+5ab91799554299753720f6ea,5ab91799554299753720f6ea__d0__begin,0,begin,concat,Cannot determine,26 August 2013,0.0,0.0,226,3,5.475218199999745,ok,bridge,True
+5a7d32af55429907fabef0ca,5a7d32af55429907fabef0ca__d0__begin,0,begin,concat,Parental Advisory,Recording Industry Association of America,0.0,0.0,355,4,8.331846399999904,ok,bridge,True
+5a7280105542994cef4bc2e4,5a7280105542994cef4bc2e4__d0__begin,0,begin,concat,Inside,Limbo,0.0,0.0,284,2,6.595577399999911,ok,bridge,True
+5ac38bf355429939154137ba,5ac38bf355429939154137ba__d0__begin,0,begin,concat,opposing a united Ireland,united Ireland,0.0,0.8,309,6,7.413611700000274,ok,bridge,True
+5ae138d855429920d523432d,5ae138d855429920d523432d__d0__begin,0,begin,concat,Jim Carrey,Jim Carrey,1.0,1.0,313,4,7.0782201000001805,ok,bridge,True
+5a77a9df55429967ab10521c,5a77a9df55429967ab10521c__d0__begin,0,begin,concat,C. S. Lewis,Clive Staples Lewis,0.0,0.3333333333333333,320,6,7.943514699999923,ok,bridge,True
+5a7b443c5542992d025e67ce,5a7b443c5542992d025e67ce__d0__begin,0,begin,concat,Franco Dragone,Franco Dragone,1.0,1.0,423,5,10.456275500000174,ok,bridge,True
+5a9092cc55429916514e74fd,5a9092cc55429916514e74fd__d0__begin,0,begin,concat,Best Sound,Best Sound,1.0,1.0,254,3,5.927755199999865,ok,bridge,True
+5ab97cd0554299753720f81a,5ab97cd0554299753720f81a__d0__begin,0,begin,concat,Weider Publications,Christine MacIntyre,0.0,0.0,481,4,11.140705100000105,ok,bridge,True
+5a80f42b55429938b614226c,5a80f42b55429938b614226c__d0__begin,0,begin,concat,Cannot determine,end of the 17th century,0.0,0.0,278,3,6.9611060000002,ok,bridge,True
+5adbfffb5542994650320c39,5adbfffb5542994650320c39__d0__begin,0,begin,concat,September,September 1901,0.0,0.6666666666666666,321,2,7.19681619999983,ok,bridge,True
+5addda1b5542992200553b55,5addda1b5542992200553b55__d0__begin,0,begin,concat,Polish,Polish,1.0,1.0,356,3,8.462687600000208,ok,bridge,True
+5a7283365542991f9a20c4b2,5a7283365542991f9a20c4b2__d0__begin,0,begin,concat,Rule of three,rule of three,1.0,1.0,325,4,7.953078999999889,ok,bridge,True
+5ac2d9f65542996773102631,5ac2d9f65542996773102631__d0__begin,0,begin,concat,The Omega Man,The Omega Man,1.0,1.0,333,4,8.575370999999905,ok,bridge,True
+5a7effeb5542994959419aa0,5a7effeb5542994959419aa0__d0__begin,0,begin,concat,Maize,Maize,1.0,1.0,288,3,7.578790499999741,ok,bridge,True
+5a7344e95542991f9a20c6ce,5a7344e95542991f9a20c6ce__d0__begin,0,begin,concat,Promiscuous,Rudebox,0.0,0.0,443,4,9.89587709999978,ok,bridge,True
+5a7a954855429941d65f26cd,5a7a954855429941d65f26cd__d0__begin,0,begin,concat,Imagine,John Lennon/Plastic Ono Band,0.0,0.0,252,2,5.998011700000006,ok,bridge,True
+5ab2909a5542993be8fa994f,5ab2909a5542993be8fa994f__d0__begin,0,begin,concat,clay-mation,clay animation,0.0,0.0,317,5,7.489232599999923,ok,bridge,True
+5a75f1a755429976ec32bcb1,5a75f1a755429976ec32bcb1__d0__begin,0,begin,concat,Aubrey Plaza,Rashida Jones,0.0,0.0,422,5,10.55166089999966,ok,bridge,True
+5a862c38554299211dda2a9a,5a862c38554299211dda2a9a__d0__begin,0,begin,concat,Pacific War,the Asia-Pacific War,0.0,0.5,292,3,6.898013800000172,ok,bridge,True
+5a81ea115542995ce29dcc78,5a81ea115542995ce29dcc78__d0__begin,0,begin,concat,Parlophone Records,Parlophone Records,1.0,1.0,303,5,9.163995600000362,ok,bridge,True
+5a8911ad554299515336129c,5a8911ad554299515336129c__d0__begin,0,begin,concat,Miss Universe 2010,Miss Universe 2010,1.0,1.0,348,8,11.315581000000293,ok,bridge,True
+5abe89dd55429976d4830b5d,5abe89dd55429976d4830b5d__d0__begin,0,begin,concat,Eduardo Kuno Becker Paz,Eduardo Kuno Becker Paz,1.0,1.0,267,8,7.354552400000102,ok,bridge,True
+5ab43b8a5542991779162c22,5ab43b8a5542991779162c22__d0__begin,0,begin,concat,1827,1827,1.0,1.0,275,5,7.15743539999994,ok,bridge,True
+5ac3d1d9554299204fd21e8a,5ac3d1d9554299204fd21e8a__d0__begin,0,begin,concat,4,four,0.0,0.0,319,2,7.2979078999997,ok,bridge,True
+5ae3dfb05542992e3233c490,5ae3dfb05542992e3233c490__d0__begin,0,begin,concat,Dominique Wilkins,Jacques Dominique Wilkins,0.0,0.8,398,5,9.025234000000182,ok,bridge,True
+5a8ee6915542990e94052bad,5a8ee6915542990e94052bad__d0__begin,0,begin,concat,Fourth season,third,0.0,0.0,425,3,8.75066919999972,ok,bridge,True
+5ae305355542992decbdcdc2,5ae305355542992decbdcdc2__d0__begin,0,begin,concat,Leona Lewis,Leona Lewis,1.0,1.0,402,4,8.379086399999778,ok,bridge,True
+5a7d7d895542995f4f402281,5a7d7d895542995f4f402281__d0__begin,0,begin,concat,"the only player ever to score 1,000 points with two different teams","score 1,000 points with two different teams",0.0,0.7777777777777778,474,18,11.367102000000159,ok,bridge,True
+5a758ba75542992db9473677,5a758ba75542992db9473677__d0__begin,0,begin,concat,Garo Yepremian was born first.,"""Garo"" Yepremian",0.0,0.5714285714285715,196,10,5.44320689999995,ok,comparison,True
+5ae1d32a554299492dc91b9c,5ae1d32a554299492dc91b9c__d0__begin,0,begin,concat,2011,2011,1.0,1.0,255,5,5.590152900000248,ok,bridge,True
+5a8ad8ed5542992d82986fa3,5a8ad8ed5542992d82986fa3__d0__begin,0,begin,concat,8648,"8,648",1.0,1.0,290,5,5.942759300000034,ok,bridge,True
+5ab3e07e55429969a97a81e5,5ab3e07e55429969a97a81e5__d0__begin,0,begin,concat,Surtees Racing Organisation,Surtees Racing Organisation team,0.0,0.8571428571428571,405,5,8.369313300000158,ok,bridge,True
+5ade9c2155429939a52fe8fe,5ade9c2155429939a52fe8fe__d0__begin,0,begin,concat,1854,1854,1.0,1.0,269,5,6.27936950000003,ok,bridge,True
+5abc715f5542993a06baf8ea,5abc715f5542993a06baf8ea__d0__begin,0,begin,concat,Shafran,Daniil Shafran,0.0,0.6666666666666666,252,4,6.690729999999803,ok,bridge,True
+5a76387d554299109176e6ba,5a76387d554299109176e6ba__d0__begin,0,begin,concat,Cannot determine,Am Rong,0.0,0.0,344,3,7.013984399999572,ok,comparison,True
+5a72224755429971e9dc92be,5a72224755429971e9dc92be__d0__begin,0,begin,concat,Bereneg Bank,Dain Rauscher Wessels,0.0,0.0,331,5,7.557765599999584,ok,comparison,True
+5add3ccc5542997545bbbce5,5add3ccc5542997545bbbce5__d0__begin,0,begin,concat,Klasky Csupo,Klasky Csupo,1.0,1.0,260,8,5.71056230000022,ok,bridge,True
+5a711ef85542994082a3e5ac,5a711ef85542994082a3e5ac__d0__begin,0,begin,concat,Howard University Hospital,Howard University Hospital,1.0,1.0,359,4,7.6204539999998815,ok,comparison,True
+5ab5d9af554299494045f07e,5ab5d9af554299494045f07e__d0__begin,0,begin,concat,Michael Sarnoski,Mitchell Block and Michael Sarnoski,0.0,0.5714285714285715,295,6,7.382307999999739,ok,bridge,True
+5ae4f96755429913cc204551,5ae4f96755429913cc204551__d0__begin,0,begin,concat,Cannot determine,1787,0.0,0.0,258,3,5.800364599999739,ok,bridge,True
+5a77671255429966f1a36d21,5a77671255429966f1a36d21__d0__begin,0,begin,concat,Presence of negotiation phases,negotiation phases,0.0,0.6666666666666666,432,5,9.221203899999637,ok,comparison,True
+5a77bef05542992a6e59dfaf,5a77bef05542992a6e59dfaf__d0__begin,0,begin,concat,Katherine Harris,Katherine Harris,1.0,1.0,294,4,6.005522600000404,ok,bridge,True
+5ae6196d5542995703ce8afd,5ae6196d5542995703ce8afd__d0__begin,0,begin,concat,Kirov Ballet,The Mariinsky Ballet,0.0,0.5,268,5,5.511381399999664,ok,bridge,True
+5a8ac87d55429970aeb7031d,5a8ac87d55429970aeb7031d__d0__begin,0,begin,concat,Jeff Van Gundy,Jeffrey William Van Gundy,0.0,0.5714285714285715,295,5,6.051902199999859,ok,bridge,True
+5ae73c00554299572ea5478a,5ae73c00554299572ea5478a__d0__begin,0,begin,concat,1856,1856,1.0,1.0,235,5,4.8668251999997665,ok,bridge,True
+5ae75c395542991bbc9761f7,5ae75c395542991bbc9761f7__d0__begin,0,begin,concat,Julia McKenzie,Julia McKenzie,1.0,1.0,281,4,5.61045520000016,ok,bridge,True
+5a7b23d355429931da12c9f1,5a7b23d355429931da12c9f1__d0__begin,0,begin,concat,Eric Gaffney,Eric Gaffney,1.0,1.0,369,5,7.305478499999936,ok,comparison,True
+5a7e6f295542991319bc94b1,5a7e6f295542991319bc94b1__d0__begin,0,begin,concat,Pope John X,Pope John X,1.0,1.0,221,5,4.438286899999639,ok,bridge,True
+5a7c75045542990527d554b2,5a7c75045542990527d554b2__d0__begin,0,begin,concat,Karel Reisz was born first.,Nick Grindé,0.0,0.0,219,9,5.2758521000000655,ok,comparison,True
+5ac0b6b15542996f0d89cc1e,5ac0b6b15542996f0d89cc1e__d0__begin,0,begin,concat,Holger Danske,Ogier the Dane,0.0,0.0,208,5,4.5256742000001395,ok,bridge,True
+5add16b65542990d50227dd2,5add16b65542990d50227dd2__d0__begin,0,begin,concat,16–21 years old,16–21,0.0,0.5,168,8,3.8777557999997043,ok,bridge,True
+5a84a5385542990548d0b2d9,5a84a5385542990548d0b2d9__d0__begin,0,begin,concat,Ohio Turnpike,Ohio Turnpike,1.0,1.0,351,4,7.1467263000004095,ok,bridge,True
+5ac2e9c45542990b17b154a0,5ac2e9c45542990b17b154a0__d0__begin,0,begin,concat,December 1978,1978,0.0,0.6666666666666666,484,7,9.642288500000177,ok,bridge,True
+5a84524a554299123d8c2203,5a84524a554299123d8c2203__d0__begin,0,begin,concat,5,five books,0.0,0.0,401,2,7.71553270000004,ok,bridge,True
+5add1e565542990d50227dea,5add1e565542990d50227dea__d0__begin,0,begin,concat,Chris Claremont,Chris Claremont,1.0,1.0,409,4,9.126686499999778,ok,bridge,True
+5ac2efd65542990b17b154c7,5ac2efd65542990b17b154c7__d0__begin,0,begin,concat,10,the tenth season,0.0,0.0,328,3,6.903251799999907,ok,bridge,True
+5a7cc58f554299452d57ba45,5a7cc58f554299452d57ba45__d0__begin,0,begin,concat,1,14,0.0,0.0,389,2,8.045027799999843,ok,bridge,True
+5ab7c6995542993667794005,5ab7c6995542993667794005__d0__begin,0,begin,concat,cover band,Bothtec,0.0,0.0,497,3,11.570057500000075,ok,bridge,True
+5a7fb7985542994857a767d2,5a7fb7985542994857a767d2__d0__begin,0,begin,concat,Claudio López,Claudio Javier López,0.0,0.8,247,4,6.101655000000392,ok,bridge,True
+5ab1d983554299340b52540a,5ab1d983554299340b52540a__d0__begin,0,begin,concat,"The attraction at Universal Studios that was based on ""The Tonight Show"" replaced an attraction based on the movie ""Twister"".",Ghostbusters Spooktacular,0.0,0.0,278,26,9.430667199999789,ok,bridge,True
+5ae49b705542995ad6573dbc,5ae49b705542995ad6573dbc__d0__begin,0,begin,concat,Cannot determine,Germany and other parts of Central Europe,0.0,0.0,179,3,4.263256400000046,ok,bridge,True
+5ab4304a55429942dd415ec5,5ab4304a55429942dd415ec5__d0__begin,0,begin,concat,South America,South America,1.0,1.0,304,3,6.852467000000161,ok,bridge,True
+5ac2768d5542990b17b153a8,5ac2768d5542990b17b153a8__d0__begin,0,begin,concat,18 or 19 November 1786,19 November 1786,0.0,0.7499999999999999,264,13,7.824852700000065,ok,bridge,True
+5a7ab51055429927d897bef6,5a7ab51055429927d897bef6__d0__begin,0,begin,concat,1961,1961,1.0,1.0,191,5,4.6881922000002305,ok,bridge,True
+5a77ddb855429967ab1052d8,5a77ddb855429967ab1052d8__d0__begin,0,begin,concat,Cyndi Lauper,"Cynthia Ann Stephanie ""Cyndi"" Lauper",0.0,0.5714285714285715,355,6,9.273226499999964,ok,bridge,True
+5ae13bf1554299422ee99634,5ae13bf1554299422ee99634__d0__begin,0,begin,concat,Philip Aaberg,Philip Aaberg,1.0,1.0,303,5,8.635228000000097,ok,bridge,True
+5a88ca4e55429938390d3fc2,5a88ca4e55429938390d3fc2__d0__begin,0,begin,concat,Hugh Grosvenor,Prince George of Cambridge,0.0,0.0,372,5,9.659053700000186,ok,bridge,True
+5aba6f3e55429955dce3ee21,5aba6f3e55429955dce3ee21__d0__begin,0,begin,concat,TVB Jade,Dragon TV,0.0,0.0,320,4,7.805682900000193,ok,bridge,True
+5a8f05b1554299458435d517,5a8f05b1554299458435d517__d0__begin,0,begin,concat,Viscount Cranborne,Viscount Cranborne,1.0,1.0,382,5,10.280132099999719,ok,bridge,True
+5a864ff7554299211dda2af2,5a864ff7554299211dda2af2__d0__begin,0,begin,concat,Taylor Swift,Taylor Swift,1.0,1.0,344,3,8.577875700000277,ok,bridge,True
+5a78b3f7554299148911f94c,5a78b3f7554299148911f94c__d0__begin,0,begin,concat,musician,former model,0.0,0.0,239,3,6.106834599999729,ok,bridge,True
+5a73672b5542991f29ee2de7,5a73672b5542991f29ee2de7__d0__begin,0,begin,concat,Bernard King,Bernard King,1.0,1.0,355,4,9.008594299999913,ok,bridge,True
+5ae75e335542991e8301cc70,5ae75e335542991e8301cc70__d0__begin,0,begin,concat,Lincoln Riley,Lincoln Riley,1.0,1.0,457,4,10.762780699999894,ok,bridge,True
+5a737dc455429908901be2c9,5a737dc455429908901be2c9__d0__begin,0,begin,concat,Olimpiyskiy National Sports Complex,Olimpiyskiy National Sports Complex,1.0,1.0,335,10,8.849684100000104,ok,bridge,True
+5a7da3a95542990b8f5039e6,5a7da3a95542990b8f5039e6__d0__begin,0,begin,concat,first baseman,first baseman,1.0,1.0,321,3,7.152184399999896,ok,bridge,True
+5abff9905542997d64295980,5abff9905542997d64295980__d0__begin,0,begin,concat,Egremont,Egremont,1.0,1.0,268,5,6.4329836000001706,ok,bridge,True
+5ac2381355429951e9e684a9,5ac2381355429951e9e684a9__d0__begin,0,begin,concat,Pac-12 Conference,Pac-12 Conference,1.0,1.0,395,7,9.116846400000213,ok,bridge,True
+5ab2ac3d55429929539467ce,5ab2ac3d55429929539467ce__d0__begin,0,begin,concat,Overijssel,Overijssel,1.0,1.0,171,4,4.085223500000211,ok,bridge,True
+5add26075542994ed6169c9c,5add26075542994ed6169c9c__d0__begin,0,begin,concat,WAMC,WAMC,1.0,1.0,370,4,8.180472200000168,ok,bridge,True
+5aba7cb455429901930fa7eb,5aba7cb455429901930fa7eb__d0__begin,0,begin,concat,Cannot determine,National Aviation Hall of Fame,0.0,0.0,348,3,8.207176700000218,ok,bridge,True
+5ab1ebff5542993be8fa9882,5ab1ebff5542993be8fa9882__d0__begin,0,begin,concat,Myrtus,Eustoma,0.0,0.0,194,4,4.812537600000269,ok,comparison,True
+5a88696b554299206df2b25b,5a88696b554299206df2b25b__d0__begin,0,begin,concat,Cannot determine,musician,0.0,0.0,359,3,8.080715900000087,ok,comparison,True
+5a72a6d855429901807daf27,5a72a6d855429901807daf27__d0__begin,0,begin,concat,Fred M. Vinson,Fred M. Vinson,1.0,1.0,257,6,7.005217299999913,ok,bridge,True
+5a8c758d5542995e66a475ff,5a8c758d5542995e66a475ff__d0__begin,0,begin,concat,Easy,Easy,1.0,1.0,234,2,4.81333050000012,ok,bridge,True
+5ae01fcf554299025d62a411,5ae01fcf554299025d62a411__d0__begin,0,begin,concat,girls aged 11 to 18,girls aged 11 to 18,1.0,1.0,228,10,6.1281496999999945,ok,bridge,True
+5a7723fa55429966f1a36ca0,5a7723fa55429966f1a36ca0__d0__begin,0,begin,concat,La Belle Assemblée was published earlier.,La Belle Assemblée,0.0,0.6666666666666666,275,10,7.396792999999889,ok,comparison,True
+5ae3f33e5542991a06ce9a3d,5ae3f33e5542991a06ce9a3d__d0__begin,0,begin,concat,Battle of Matewan,Battle of Matewan,1.0,1.0,259,5,6.2470564999998714,ok,bridge,True
+5ade8f5955429975fa854f10,5ade8f5955429975fa854f10__d0__begin,0,begin,concat,Judge Doom,Judge Doom,1.0,1.0,346,3,7.418771899999683,ok,bridge,True
+5ab29956554299194fa9342d,5ab29956554299194fa9342d__d0__begin,0,begin,concat,Mandalay Entertainment,Mandalay Entertainment,1.0,1.0,336,5,7.870992599999681,ok,bridge,True
+5a76364d5542994ccc918719,5a76364d5542994ccc918719__d0__begin,0,begin,concat,December 1974,December 1974,1.0,1.0,375,7,8.796980900000108,ok,bridge,True
+5a77a3a355429967ab105211,5a77a3a355429967ab105211__d0__begin,0,begin,concat,Harpe brothers,the Harpe brothers,1.0,1.0,354,4,9.274578200000178,ok,bridge,True
+5a77d4eb55429949eeb29f74,5a77d4eb55429949eeb29f74__d0__begin,0,begin,concat,Alexander Bashlachev,Alexander Nickolaevich Bashlachev,0.0,0.8,343,6,8.752699599999687,ok,bridge,True
+5ae72f75554299572ea5476c,5ae72f75554299572ea5476c__d0__begin,0,begin,concat,Cannot determine,Colonization movement or Black Zionism,0.0,0.0,327,3,7.988604600000144,ok,bridge,True
+5a84eecd5542994c784dda8e,5a84eecd5542994c784dda8e__d0__begin,0,begin,concat,Cannot determine,military,0.0,0.0,286,3,6.85035629999993,ok,bridge,True
+5a75e7b255429976ec32bc95,5a75e7b255429976ec32bc95__d0__begin,0,begin,concat,Cannot determine,Strange Synergy,0.0,0.0,269,3,5.986271599999782,ok,comparison,True
+5a89e3995542992e4fca844d,5a89e3995542992e4fca844d__d0__begin,0,begin,concat,Chippewa County,Chippewa County,1.0,1.0,392,6,9.874616600000081,ok,bridge,True
+5a8d7b1755429941ae14dfc6,5a8d7b1755429941ae14dfc6__d0__begin,0,begin,concat,Cannot determine,"51,271",0.0,0.0,327,3,8.469278900000063,ok,bridge,True
+5a80721b554299485f5985ef,5a80721b554299485f5985ef__d0__begin,0,begin,concat,World War II,World War II,1.0,1.0,339,4,7.368013600000268,ok,bridge,True
+5ab69c25554299110f219a39,5ab69c25554299110f219a39__d0__begin,0,begin,concat,Owsley Stanley,Owsley Stanley,1.0,1.0,405,5,10.335710500000005,ok,bridge,True
+5a7af4bb55429927d897bf1d,5a7af4bb55429927d897bf1d__d0__begin,0,begin,concat,1926,1926,1.0,1.0,239,5,6.871429199999966,ok,bridge,True
+5a771de05542993569682cc8,5a771de05542993569682cc8__d0__begin,0,begin,concat,Sadar Bazaar,Sadar Bazaar,1.0,1.0,259,5,7.008600300000126,ok,bridge,True
+5ab1dcab5542993be8fa985e,5ab1dcab5542993be8fa985e__d0__begin,0,begin,concat,Butler,Marie,0.0,0.0,293,3,7.26171020000038,ok,bridge,True
+5ab2d3c5554299295394687a,5ab2d3c5554299295394687a__d0__begin,0,begin,concat,Phillip Noyce,Phillip Noyce,1.0,1.0,394,6,9.206795800000236,ok,bridge,True
+5a7769a35542993569682d8f,5a7769a35542993569682d8f__d0__begin,0,begin,concat,Baghdad ER,The Ten-Year Lunch,0.0,0.0,284,5,6.599578299999848,ok,comparison,True
+5a8dd5f955429917b4a5bcc7,5a8dd5f955429917b4a5bcc7__d0__begin,0,begin,concat,Cannot determine,paracyclist,0.0,0.0,215,3,5.136539500000254,ok,bridge,True
+5ae4c96355429913cc204506,5ae4c96355429913cc204506__d0__begin,0,begin,concat,400,400 members,0.0,0.6666666666666666,259,4,6.093717299999753,ok,bridge,True
+5a82e36255429940e5e1a93b,5a82e36255429940e5e1a93b__d0__begin,0,begin,concat,Nani,Nani,1.0,1.0,339,3,8.15657050000027,ok,bridge,True
+5abd04bd5542992ac4f381a9,5abd04bd5542992ac4f381a9__d0__begin,0,begin,concat,2007,2007 Formula One season,0.0,0.4,320,5,8.108767599999737,ok,bridge,True
+5abd2cde5542993062266bb1,5abd2cde5542993062266bb1__d0__begin,0,begin,concat,Game Informer is published by GameStop Corp.,GameStop Corp.,0.0,0.4444444444444445,379,11,9.81934209999963,ok,bridge,True
+5adf69055542995534e8c7a4,5adf69055542995534e8c7a4__d0__begin,0,begin,concat,"St Andrews, Fife, Scotland","St Andrews, Fife, Scotland",1.0,1.0,252,8,6.737746799999968,ok,bridge,True
+5ab2be12554299295394686b,5ab2be12554299295394686b__d0__begin,0,begin,concat,Steve Bruce,"Stephen Roger ""Steve"" Bruce",0.0,0.6666666666666666,414,3,9.472998899999766,ok,bridge,True
+5a8f799d55429918e830d22d,5a8f799d55429918e830d22d__d0__begin,0,begin,concat,Myrsine,Myrsine,1.0,1.0,350,4,8.835840100000041,ok,comparison,True
+5ab234c65542993be8fa98c6,5ab234c65542993be8fa98c6__d0__begin,0,begin,concat,Luca Guadagnino,Luca Guadagnino,1.0,1.0,371,7,10.077663900000061,ok,bridge,True
+5a8eaa74554299068b959e88,5a8eaa74554299068b959e88__d0__begin,0,begin,concat,The Onion,The Onion,1.0,1.0,277,3,6.210696000000098,ok,bridge,True
+5a7b77d95542997c3ec971a5,5a7b77d95542997c3ec971a5__d0__begin,0,begin,concat,rock band,rock band,1.0,1.0,347,3,7.486228799999935,ok,bridge,True
+5a8b45765542995d1e6f1333,5a8b45765542995d1e6f1333__d0__begin,0,begin,concat,Berklee College of Music,Berklee College of Music,1.0,1.0,386,7,9.19606930000009,ok,bridge,True
+5ae25e835542992decbdccd1,5ae25e835542992decbdccd1__d0__begin,0,begin,concat,July 25 to August 4,July 25 to August 4,1.0,1.0,171,9,4.302348100000017,ok,bridge,True
+5ab7c1a955429928e1fe38c8,5ab7c1a955429928e1fe38c8__d0__begin,0,begin,concat,The Bye Bye Man,The Bye Bye Man,1.0,1.0,257,5,5.657877999999982,ok,bridge,True
+5ae0413555429942ec259c61,5ae0413555429942ec259c61__d0__begin,0,begin,concat,Russell T Davies,Russell T Davies,1.0,1.0,394,5,8.934943699999621,ok,bridge,True
+5a82e25555429954d2e2ebbf,5a82e25555429954d2e2ebbf__d0__begin,0,begin,concat,Eva Ibbotson,Eva Ibbotson,1.0,1.0,264,7,5.64526560000013,ok,bridge,True
+5a89432b554299669944a519,5a89432b554299669944a519__d0__begin,0,begin,concat,Operation Watchtower,Operation Watchtower,1.0,1.0,249,4,5.1406418000001395,ok,bridge,True
+5adbfa38554299438c868d00,5adbfa38554299438c868d00__d0__begin,0,begin,concat,Cannot determine,7 November 192610,0.0,0.0,322,3,6.730552900000021,ok,bridge,True
+5ab6633b55429954757d3278,5ab6633b55429954757d3278__d0__begin,0,begin,concat,Iron Man 3,Iron Man 3,1.0,1.0,570,5,12.147433500000261,ok,bridge,True
+5a907bf05542995651fb5164,5a907bf05542995651fb5164__d0__begin,0,begin,concat,1522,1522,1.0,1.0,282,5,6.086625599999934,ok,bridge,True
+5a74fd6d5542993748c8977d,5a74fd6d5542993748c8977d__d0__begin,0,begin,concat,Cannot determine,Mondays,0.0,0.0,222,3,5.418625299999803,ok,bridge,True
+5a8f55aa554299458435d5bc,5a8f55aa554299458435d5bc__d0__begin,0,begin,concat,Aksel Sandemose,Aksel Sandemose,1.0,1.0,503,7,11.364148600000135,ok,bridge,True
+5ab5ee055542997d4ad1f259,5ab5ee055542997d4ad1f259__d0__begin,0,begin,concat,soccer,soccer,1.0,1.0,383,3,9.834836800000176,ok,bridge,True
+5a8f24cc55429924144829e7,5a8f24cc55429924144829e7__d0__begin,0,begin,concat,Dresden,Battle of Dresden,0.0,0.5,421,3,10.42342460000009,ok,bridge,True
+5ae1894f5542997b2ef7d1f4,5ae1894f5542997b2ef7d1f4__d0__begin,0,begin,concat,1983,1983,1.0,1.0,237,5,5.570445699999709,ok,bridge,True
+5ae532f85542990ba0bbb20a,5ae532f85542990ba0bbb20a__d0__begin,0,begin,concat,Man Haron Monis,Man Haron,0.0,0.8,251,6,6.269512200000008,ok,bridge,True
+5adf39ce5542995534e8c76d,5adf39ce5542995534e8c76d__d0__begin,0,begin,concat,Shakespeare plays,Shakespeare performances,0.0,0.5,330,4,6.899392299999818,ok,bridge,True
+5abbf698554299114383a0b5,5abbf698554299114383a0b5__d0__begin,0,begin,concat,English Electric Canberra,English Electric Canberra,1.0,1.0,533,4,11.294642599999861,ok,bridge,True
+5ae724ec5542995703ce8bd8,5ae724ec5542995703ce8bd8__d0__begin,0,begin,concat,Cannot determine,Arendelle,0.0,0.0,274,3,6.710457799999858,ok,bridge,True
+5a728fbd5542992359bc30f8,5a728fbd5542992359bc30f8__d0__begin,0,begin,concat,Harlow Cuadra and Joseph Kerekes,Harlow Cuadra and Joseph Kerekes,1.0,1.0,317,11,9.79650589999983,ok,bridge,True
+5ab2fccb5542991669774176,5ab2fccb5542991669774176__d0__begin,0,begin,concat,Vince Staples,Vince Staples,1.0,1.0,314,4,8.342531899999813,ok,bridge,True
+5ac3e01d5542997ea680c969,5ac3e01d5542997ea680c969__d0__begin,0,begin,concat,1968,Division of Sydney,0.0,0.0,348,5,8.994510900000023,ok,bridge,True
+5a84c89a5542992a431d1a9c,5a84c89a5542992a431d1a9c__d0__begin,0,begin,concat,Forest of Bowland,"""Switzerland of England""",0.0,0.3333333333333333,210,5,9.139532000000145,ok,bridge,True
+5a866b5b554299211dda2b23,5a866b5b554299211dda2b23__d0__begin,0,begin,concat,Grand Prix motorcycle racing,motorsport world championship,0.0,0.0,297,5,8.643739800000276,ok,bridge,True
+5a836d8a554299123d8c2113,5a836d8a554299123d8c2113__d0__begin,0,begin,concat,Valerie Bertinelli,Bonnie Franklin,0.0,0.0,247,6,7.905841499999951,ok,bridge,True
+5a7148005542994082a3e759,5a7148005542994082a3e759__d0__begin,0,begin,concat,Kinnairdy Castle,Kinnairdy Castle,1.0,1.0,275,6,7.745118199999979,ok,bridge,True
+5ae6911955429908198fa626,5ae6911955429908198fa626__d0__begin,0,begin,concat,Mrs. Eastwood & Company,Mrs. Eastwood & Company,1.0,1.0,226,7,6.930001000000175,ok,bridge,True
+5ae72b96554299572ea5474e,5ae72b96554299572ea5474e__d0__begin,0,begin,concat,Mezzanine,Mezzanine,1.0,1.0,252,4,7.368643599999814,ok,bridge,True
+5a88658955429938390d3f47,5a88658955429938390d3f47__d0__begin,0,begin,concat,requiring only men to register for the draft,Conscription,0.0,0.0,464,10,13.325425300000006,ok,bridge,True
+5ade99235542997c77adee7f,5ade99235542997c77adee7f__d0__begin,0,begin,concat,"Midland, Michigan","Midland, Michigan, United States",0.0,0.6666666666666666,356,5,10.249920799999927,ok,bridge,True
+5a878d795542993e715abf9d,5a878d795542993e715abf9d__d0__begin,0,begin,concat,Milk Barn Animation,Goldie & Bear,0.0,0.0,371,5,10.418396499999744,ok,bridge,True
+5ac509e95542994611c8b333,5ac509e95542994611c8b333__d0__begin,0,begin,concat,Twist,the Twist,1.0,1.0,259,3,9.855313700000352,ok,bridge,True
+5adfd42555429942ec259b52,5adfd42555429942ec259b52__d0__begin,0,begin,concat,I Saw Her Standing There,I Saw Her Standing There,1.0,1.0,361,6,13.97702309999977,ok,bridge,True
+5a7652785542992db9473760,5a7652785542992db9473760__d0__begin,0,begin,concat,Wolfgang Becker,Wolfgang Becker,1.0,1.0,224,5,5.521148300000277,ok,comparison,True
+5a8ee4315542990e94052ba7,5a8ee4315542990e94052ba7__d0__begin,0,begin,concat,Treaty of Gandamak,Treaty of Gandamak,1.0,1.0,355,8,8.851261400000112,ok,bridge,True
+5a8b452655429971feec468e,5a8b452655429971feec468e__d0__begin,0,begin,concat,Chauncey Billups,signing free agent Chauncey Billups,0.0,0.5714285714285715,444,6,9.307102100000066,ok,bridge,True
+5a7cbf93554299452d57b9f5,5a7cbf93554299452d57b9f5__d0__begin,0,begin,concat,Magdalen College,Magdalen College,1.0,1.0,316,5,6.467474500000208,ok,bridge,True
+5a810d7655429903bc27b915,5a810d7655429903bc27b915__d0__begin,0,begin,concat,bass,bass,1.0,1.0,288,3,5.61127740000029,ok,bridge,True
+5aba5c625542994dbf0198f2,5aba5c625542994dbf0198f2__d0__begin,0,begin,concat,John Wesley,George Whitefield,0.0,0.0,311,3,6.237653099999989,ok,bridge,True
+5ae688065542996d980e7beb,5ae688065542996d980e7beb__d0__begin,0,begin,concat,122067,"122,067",1.0,1.0,426,7,8.596080499999971,ok,bridge,True
+5a84f4c75542997175ce1f31,5a84f4c75542997175ce1f31__d0__begin,0,begin,concat,Bellini,Vincenzo Salvatore Carmelo Francesco Bellini,0.0,0.33333333333333337,331,3,7.229264300000068,ok,bridge,True
+5a9057795542990a984935f7,5a9057795542990a984935f7__d0__begin,0,begin,concat,massively multiplayer online role-playing video game,massively multiplayer online role-playing video game,1.0,1.0,247,9,5.971666299999924,ok,bridge,True
+5ab2f85b55429929539468dc,5ab2f85b55429929539468dc__d0__begin,0,begin,concat,8th to 16th centuries,8th and 16th centuries,0.0,0.75,312,9,7.138640799999848,ok,bridge,True
+5a8b77705542995d1e6f13aa,5a8b77705542995d1e6f13aa__d0__begin,0,begin,concat,Sirius XM,Sirius XM Holdings,0.0,0.8,236,4,5.709619599999769,ok,bridge,True
+5abc817c5542993a06baf8fd,5abc817c5542993a06baf8fd__d0__begin,0,begin,concat,1960s,in the late 1960s,0.0,0.5,305,6,7.054970800000319,ok,bridge,True
+5a76dc2d55429972597f13eb,5a76dc2d55429972597f13eb__d0__begin,0,begin,concat,Cheap Thrills,"""Cheap Thrills"" by Sia",0.0,0.6666666666666666,376,4,8.30020450000029,ok,bridge,True
+5a7a11c85542996a35c170b4,5a7a11c85542996a35c170b4__d0__begin,0,begin,concat,"The Four III is the final installment of the trilogy based on Woon Swee Oan's novel series ""Si Da Ming Bu"", which translates to ""The Four Great Constables"" in English. Therefore, the English translation of the name of the novel series is ""The Four Great Constables"".","""The Four Great Constables""",0.0,0.14634146341463414,305,61,13.40741960000014,ok,bridge,True
+5a721dfd55429971e9dc928b,5a721dfd55429971e9dc928b__d0__begin,0,begin,concat,Thorgan Hazard,Thorgan Ganael Francis Hazard,0.0,0.6666666666666666,240,4,5.568719699999747,ok,bridge,True
+5ae7620f5542997ec2727627,5ae7620f5542997ec2727627__d0__begin,0,begin,concat,French Footballer of the Year,Ballon d'Or,0.0,0.0,480,7,10.557368899999801,ok,bridge,True
+5a8c2adc554299240d9c20a9,5a8c2adc554299240d9c20a9__d0__begin,0,begin,concat,Oklahoma Sooners,the Oklahoma Sooners,1.0,1.0,305,6,6.781827499999963,ok,bridge,True
+5ab7f0b9554299366779405d,5ab7f0b9554299366779405d__d0__begin,0,begin,concat,Evergreen,plants,0.0,0.0,287,3,5.647676000000047,ok,comparison,True
+5a8832d355429938390d3f03,5a8832d355429938390d3f03__d0__begin,0,begin,concat,Norodom Sihanouk,Prince of Cambodia Norodom Sihanouk,0.0,0.5714285714285715,462,7,9.671427300000232,ok,bridge,True
+5a7115475542994082a3e56d,5a7115475542994082a3e56d__d0__begin,0,begin,concat,Star Wars: The Force Awakens,Star Wars: The Force Awakens,1.0,1.0,424,8,8.9542677000004,ok,bridge,True
+5a886b7555429938390d3f4d,5a886b7555429938390d3f4d__d0__begin,0,begin,concat,1963,1960s,0.0,0.0,362,5,7.979119600000104,ok,bridge,True
+5adcdea85542992c1e3a2441,5adcdea85542992c1e3a2441__d0__begin,0,begin,concat,Chinese Coffee,Chinese Coffee,1.0,1.0,287,3,6.08076630000005,ok,bridge,True
+5a74524455429979e28828f6,5a74524455429979e28828f6__d0__begin,0,begin,concat,Park Hyung-sik,Park Hyung-Sik,1.0,1.0,354,6,7.405994999999621,ok,bridge,True
+5ac39f7b554299218029dbe7,5ac39f7b554299218029dbe7__d0__begin,0,begin,concat,Harry F. Sinclair,Harry F. Sinclair,1.0,1.0,270,5,6.894784699999946,ok,bridge,True
+5a81a4135542990a1d231e37,5a81a4135542990a1d231e37__d0__begin,0,begin,concat,1909,1909,1.0,1.0,350,5,8.751765800000157,ok,bridge,True
+5ae7525f5542991e8301cc60,5ae7525f5542991e8301cc60__d0__begin,0,begin,concat,1966,1966,1.0,1.0,242,5,6.491988399999627,ok,bridge,True
+5abc0aba55429959677d6a00,5abc0aba55429959677d6a00__d0__begin,0,begin,concat,Cannot determine,The Ed Sullivan Show,0.0,0.0,339,3,7.7129054000001815,ok,bridge,True
+5ae7edee554299540e5a56ad,5ae7edee554299540e5a56ad__d0__begin,0,begin,concat,Macaronesia,Macaronesia,1.0,1.0,261,4,6.582633299999998,ok,bridge,True
+5ac3ba0455429939154138f2,5ac3ba0455429939154138f2__d0__begin,0,begin,concat,Cannot determine,China,0.0,0.0,410,3,8.20580229999996,ok,bridge,True
+5adc8977554299438c868de2,5adc8977554299438c868de2__d0__begin,0,begin,concat,Cannot determine,"various deities, beings, and heroes",0.0,0.0,281,3,5.569894799999929,ok,bridge,True
+5adc0644554299438c868d08,5adc0644554299438c868d08__d0__begin,0,begin,concat,1999,1999,1.0,1.0,317,5,7.147917399999642,ok,bridge,True
+5a87964c5542996e4f30885f,5a87964c5542996e4f30885f__d0__begin,0,begin,concat,Niveda Thomas,Nivetha Thomas,0.0,0.5,329,5,7.248568700000305,ok,bridge,True
+5a813b6f55429903bc27b951,5a813b6f55429903bc27b951__d0__begin,0,begin,concat,Oryzomyini,Oryzomyini,1.0,1.0,278,6,5.949455699999817,ok,bridge,True
+5a74760b55429974ef308c03,5a74760b55429974ef308c03__d0__begin,0,begin,concat,Gaspare Spontini was born first.,Gaspare Luigi Pacifico Spontini,0.0,0.4444444444444445,194,10,5.163086499999736,ok,comparison,True
+5a84d2ea5542992a431d1aa8,5a84d2ea5542992a431d1aa8__d0__begin,0,begin,concat,Cannot determine,"actor, writer, producer, and director",0.0,0.0,188,3,4.422035799999776,ok,comparison,True
+5a7336bd5542991f9a20c68c,5a7336bd5542991f9a20c68c__d0__begin,0,begin,concat,Mensch ärgere dich nicht,Mensch ärgere Dich nicht,1.0,1.0,210,8,4.9575417999999445,ok,comparison,True
+5a7df5635542990b8f503b0a,5a7df5635542990b8f503b0a__d0__begin,0,begin,concat,2014,2014,1.0,1.0,262,5,5.557328899999902,ok,bridge,True
+5a7e08305542995f4f4023ab,5a7e08305542995f4f4023ab__d0__begin,0,begin,concat,Al-Karaji was born first.,Abū Bakr ibn Muḥammad ibn al Ḥusayn al-Karajī,0.0,0.0,313,9,6.695613599999888,ok,comparison,True
+5a7e782655429934daa2fc26,5a7e782655429934daa2fc26__d0__begin,0,begin,concat,2000,half a million acres,0.0,0.0,480,5,9.513853599999948,ok,bridge,True
+5ac12275554299012d1db6a3,5ac12275554299012d1db6a3__d0__begin,0,begin,concat,His Dark Materials,"""Northern Lights""",0.0,0.0,311,4,6.20428819999961,ok,bridge,True
+5a75e61c5542992d0ec06012,5a75e61c5542992d0ec06012__d0__begin,0,begin,concat,Kristy Lee Cook,Kristy Lee Cook,1.0,1.0,403,5,7.962198300000182,ok,bridge,True
+5ac1bff05542994ab5c67dfc,5ac1bff05542994ab5c67dfc__d0__begin,0,begin,concat,Francisco Rafael Arellano Félix,Francisco Rafael Arellano Félix,1.0,1.0,331,9,7.349245500000052,ok,bridge,True
+5abb2f2f554299232ef4a3d7,5abb2f2f554299232ef4a3d7__d0__begin,0,begin,concat,"October 5, 1930","October 5, 1930",1.0,1.0,426,10,9.527244500000052,ok,bridge,True
+5a8b20335542996c9b8d5fb3,5a8b20335542996c9b8d5fb3__d0__begin,0,begin,concat,Head coach of the WNBA team Charlotte Sting,shortest player ever to play in the National Basketball Association,0.0,0.0,450,10,10.770502999999735,ok,bridge,True
+5ab5cedf554299488d4d9a34,5ab5cedf554299488d4d9a34__d0__begin,0,begin,concat,86,86 ft,0.0,0.6666666666666666,351,3,7.297551200000271,ok,bridge,True
+5adf39765542993a75d26435,5adf39765542993a75d26435__d0__begin,0,begin,concat,William Adelin,William Adelin,1.0,1.0,354,4,7.262986800000363,ok,bridge,True
+5ae5621655429908b63265fc,5ae5621655429908b63265fc__d0__begin,0,begin,concat,Hip hop artists,rapper,0.0,0.0,470,4,9.727940799999942,ok,bridge,True
+5a8b6eba55429950cd6afcfc,5a8b6eba55429950cd6afcfc__d0__begin,0,begin,concat,2005 season,2005 season,1.0,1.0,314,6,6.890915599999971,ok,bridge,True
+5ae4db9c55429908b6326492,5ae4db9c55429908b6326492__d0__begin,0,begin,concat,2011 AFC Asian Cup final,The final of 2011 AFC Asian Cup,0.0,0.9090909090909091,268,9,6.230659800000012,ok,bridge,True
+5a739b1955429978a71e9044,5a739b1955429978a71e9044__d0__begin,0,begin,concat,Crown Holdings,Crown Holdings Incorporated,0.0,0.8,411,4,9.978857199999766,ok,bridge,True
+5a8c4c625542995e66a475a1,5a8c4c625542995e66a475a1__d0__begin,0,begin,concat,B-17 Flying Fortress,B-17 Flying Fortress bomber,0.0,0.8571428571428571,321,7,9.100468800000272,ok,bridge,True

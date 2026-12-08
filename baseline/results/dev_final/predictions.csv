@@ -1,0 +1,51 @@
+﻿question_id,variant_id,noise_count,initial_position,method,answer_text,reference_answer,em,f1,input_tokens,output_tokens,elapsed_seconds,status,type,complete_support_retained
+5ab83d595542990e739ec886,5ab83d595542990e739ec886__d0__begin,0,begin,concat,a family member,a family member,1.0,1.0,327,4,6.758916200000158,ok,bridge,True
+5ae4818f5542995ad6573d5b,5ae4818f5542995ad6573d5b__d0__begin,0,begin,concat,Pippa,Piper,0.0,0.0,366,4,7.238697600000023,ok,bridge,True
+5a80b52f554299485f5986d6,5a80b52f554299485f5986d6__d0__begin,0,begin,concat,Jonathan Demme,"Heywood ""Woody"" Allen",0.0,0.0,420,4,8.383674400000018,ok,bridge,True
+5a8a573355429970aeb7029a,5a8a573355429970aeb7029a__d0__begin,0,begin,concat,Matildas,Australian women's national soccer team,0.0,0.0,269,4,5.857916599999953,ok,bridge,True
+5a7ca95b55429935c91b5287,5a7ca95b55429935c91b5287__d0__begin,0,begin,concat,Cannot determine,Owen Wister,0.0,0.0,284,3,5.793834399999923,ok,comparison,True
+5ae2e06d55429928c4239521,5ae2e06d55429928c4239521__d0__begin,0,begin,concat,Tennis,tennis player,0.0,0.6666666666666666,295,3,5.699609799999962,ok,comparison,True
+5adc760c5542994650320d11,5adc760c5542994650320d11__d0__begin,0,begin,concat,Willem Dafoe and Charlotte Gainsbourg,Willem Dafoe,0.0,0.5714285714285715,457,11,9.300066600000036,ok,bridge,True
+5ae4d3a55542990ba0bbb164,5ae4d3a55542990ba0bbb164__d0__begin,0,begin,concat,Dewey Lake Monster,Dewey Lake Monster,1.0,1.0,262,6,5.6511679999998705,ok,bridge,True
+5ae4903855429913cc2044a0,5ae4903855429913cc2044a0__d0__begin,0,begin,concat,Both Woodstock and American Dream are documentary films.,documentary film,0.0,0.2,192,11,4.700688899999932,ok,comparison,True
+5ac05fb55542997d64295a0b,5ac05fb55542997d64295a0b__d0__begin,0,begin,concat,Icahn Enterprises,Icahn Enterprises L.P.,0.0,0.8,314,5,6.681313000000046,ok,bridge,True
+5a7f5c9f55429969796c1a0f,5a7f5c9f55429969796c1a0f__d0__begin,0,begin,concat,Spring City,Spring city,1.0,1.0,396,3,8.107804600000236,ok,bridge,True
+5a770bb855429937353601b5,5a770bb855429937353601b5__d0__begin,0,begin,concat,Arizona State University,Arizona State University,1.0,1.0,352,4,7.052510099999836,ok,bridge,True
+5a762d53554299109176e6a7,5a762d53554299109176e6a7__d0__begin,0,begin,concat,Croatia,Croatian,0.0,0.0,389,4,8.289895600000364,ok,bridge,True
+5ae3287f5542991a06ce993b,5ae3287f5542991a06ce993b__d0__begin,0,begin,concat,2006,2006,1.0,1.0,379,5,7.587129699999878,ok,bridge,True
+5ab8cd3d5542991b5579f009,5ab8cd3d5542991b5579f009__d0__begin,0,begin,concat,Cannot determine,drawing the name out of a hat,0.0,0.0,345,3,6.792398300000059,ok,bridge,True
+5ab91f98554299753720f70d,5ab91f98554299753720f70d__d0__begin,0,begin,concat,Gangsta's Paradise,Gangsta's Paradise,1.0,1.0,262,6,5.608340400000088,ok,bridge,True
+5abbf43d5542993f40c73c2f,5abbf43d5542993f40c73c2f__d0__begin,0,begin,concat,Starflyer 59,The Innocence Mission,0.0,0.0,335,7,7.323641299999963,ok,comparison,True
+5ae20e265542994d89d5b325,5ae20e265542994d89d5b325__d0__begin,0,begin,concat,Kiernan,James G. Kiernan,0.0,0.5,288,4,6.165604499999972,ok,bridge,True
+5a79b525554299029c4b5f67,5a79b525554299029c4b5f67__d0__begin,0,begin,concat,Andes,traditional music,0.0,0.0,305,3,6.248193700000229,ok,bridge,True
+5a8d18fb5542994ba4e3dbf2,5a8d18fb5542994ba4e3dbf2__d0__begin,0,begin,concat,Cannot determine,Commissioner,0.0,0.0,366,3,7.040294400000221,ok,bridge,True
+5a7ed2c655429930675135e5,5a7ed2c655429930675135e5__d0__begin,0,begin,concat,Cannot determine,multiple awards,0.0,0.0,536,3,10.383525899999768,ok,bridge,True
+5abcf9d155429959677d6b90,5abcf9d155429959677d6b90__d0__begin,0,begin,concat,The 36th Chamber of Shaolin,"""The 36th Chamber of Shaolin""",1.0,1.0,312,10,6.645031000000017,ok,bridge,True
+5ae326d85542991a06ce9938,5ae326d85542991a06ce9938__d0__begin,0,begin,concat,Dennis Potter,Dennis Potter.,1.0,1.0,305,4,6.050436999999874,ok,bridge,True
+5a7605f85542994ccc91868d,5a7605f85542994ccc91868d__d0__begin,0,begin,concat,Battle of Hürtgen Forest,Battle of Hürtgen Forest,1.0,1.0,304,7,6.113534399999935,ok,comparison,True
+5a8ce88c55429941ae14df3b,5a8ce88c55429941ae14df3b__d0__begin,0,begin,concat,John Churchill,"John Churchill, 1st Duke of Marlborough",0.0,0.5,344,3,6.974073800000042,ok,bridge,True
+5ac2583b55429951e9e68565,5ac2583b55429951e9e68565__d0__begin,0,begin,concat,Cannot determine,Xawery Żuławski,0.0,0.0,198,3,4.134650899999997,ok,comparison,True
+5a8c8502554299585d9e36d0,5a8c8502554299585d9e36d0__d0__begin,0,begin,concat,Ed Lee,Ed Lee,1.0,1.0,314,3,6.469588400000248,ok,bridge,True
+5abce87e5542993a06baf9a5,5abce87e5542993a06baf9a5__d0__begin,0,begin,concat,Military Band of Hanover,"Military Band of Hanover,",1.0,1.0,259,6,7.04824809999991,ok,bridge,True
+5a7a4f405542994f819ef1c0,5a7a4f405542994f819ef1c0__d0__begin,0,begin,concat,Don Hall and Chris Williams,Don Hall,0.0,0.5714285714285715,322,6,6.946363700000347,ok,bridge,True
+5a77a41a5542997042120ab9,5a77a41a5542997042120ab9__d0__begin,0,begin,concat,2006,2006,1.0,1.0,498,5,10.214703699999973,ok,bridge,True
+5a7f962655429969796c1ac8,5a7f962655429969796c1ac8__d0__begin,0,begin,concat,8 Spruce Street,8 Spruce Street,1.0,1.0,260,5,6.599338299999999,ok,comparison,True
+5abcd77755429965836004ce,5abcd77755429965836004ce__d0__begin,0,begin,concat,Australian coast,Australian coast,1.0,1.0,397,3,10.165798300000006,ok,bridge,True
+5a72c6565542992359bc31a7,5a72c6565542992359bc31a7__d0__begin,0,begin,concat,Belladonna,Belladonna,1.0,1.0,333,4,7.937348799999654,ok,bridge,True
+5a7309a15542992359bc320c,5a7309a15542992359bc320c__d0__begin,0,begin,concat,Benny Andersson,Benny Andersson,1.0,1.0,325,5,7.048599499999909,ok,bridge,True
+5a74feb75542996c70cfae6d,5a74feb75542996c70cfae6d__d0__begin,0,begin,concat,Ali Qushji,Ali Qushji,1.0,1.0,477,5,10.736733400000048,ok,comparison,True
+5abce7d755429959677d6b3a,5abce7d755429959677d6b3a__d0__begin,0,begin,concat,Los Angeles,Los Angeles,1.0,1.0,435,3,9.199381899999935,ok,bridge,True
+5ab5d2ac5542992aa134a3a6,5ab5d2ac5542992aa134a3a6__d0__begin,0,begin,concat,musicians,musician,0.0,0.0,226,3,4.560313800000131,ok,comparison,True
+5a8834f05542994846c1ce26,5a8834f05542994846c1ce26__d0__begin,0,begin,concat,German,German,1.0,1.0,260,2,5.374140200000056,ok,bridge,True
+5a8fdd9c55429916514e73de,5a8fdd9c55429916514e73de__d0__begin,0,begin,concat,2006,2006,1.0,1.0,305,5,7.2244181000000935,ok,bridge,True
+5a8a57fe55429930ff3c0da0,5a8a57fe55429930ff3c0da0__d0__begin,0,begin,concat,"January 24, 2012","January 24, 2012",1.0,1.0,273,11,6.650746100000106,ok,bridge,True
+5a72b9155542992359bc3187,5a72b9155542992359bc3187__d0__begin,0,begin,concat,Acela Express,Acela Express,1.0,1.0,277,5,6.597674200000256,ok,bridge,True
+5adc0f8d55429947ff1738ef,5adc0f8d55429947ff1738ef__d0__begin,0,begin,concat,Three,Saul og David,0.0,0.0,252,2,6.364263299999948,ok,comparison,True
+5ac259585542992f1f2b3868,5ac259585542992f1f2b3868__d0__begin,0,begin,concat,Cannot determine,"May 5, 1939",0.0,0.0,235,3,7.450421900000038,ok,bridge,True
+5a8192045542995ce29dcc04,5a8192045542995ce29dcc04__d0__begin,0,begin,concat,Wakefern Food Corporation,Wakefern Food Corporation,1.0,1.0,295,5,10.56359539999994,ok,bridge,True
+5a7526945542993748c897d2,5a7526945542993748c897d2__d0__begin,0,begin,concat,2016,2016,1.0,1.0,367,5,10.897344399999838,ok,bridge,True
+5ac51c2855429924173fb5b5,5ac51c2855429924173fb5b5__d0__begin,0,begin,concat,Henry M. Morris,Henry Madison Morris,0.0,0.6666666666666666,263,5,7.237410100000034,ok,bridge,True
+5a77d5e655429967ab1052cc,5a77d5e655429967ab1052cc__d0__begin,0,begin,concat,Club,Club,1.0,1.0,281,2,7.278601900000012,ok,bridge,True
+5aba89365542994dbf019932,5aba89365542994dbf019932__d0__begin,0,begin,concat,Colin Vaines,Colin Vaines,1.0,1.0,223,5,8.232003099999929,ok,bridge,True
+5a746ddc55429929fddd8423,5a746ddc55429929fddd8423__d0__begin,0,begin,concat,Cannot determine,David John Lodge CBE,0.0,0.0,304,3,9.379009900000256,ok,comparison,True
+5abd8ee05542993062266cc8,5abd8ee05542993062266cc8__d0__begin,0,begin,concat,Mineola,Mineola,1.0,1.0,301,3,8.579167600000346,ok,bridge,True

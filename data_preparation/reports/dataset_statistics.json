@@ -1,0 +1,54 @@
+{
+  "eligible_records_before_split": 6237,
+  "noise_paragraph_exclusions_among_eligible_questions": {
+    "duplicate_noise": 15,
+    "explicit_answer_or_title_alias_overlap": 1365
+  },
+  "note": "Words are whitespace counts, not model tokens. No model answers or EM/F1 measured.",
+  "question_exclusions": {
+    "answer_not_explicit_in_support": 39,
+    "exclude_boolean_or_empty_answer": 460,
+    "fewer_than_six_eligible_noise": 664,
+    "invalid_support_sentence": 1,
+    "manual_source_or_semantic_issue": 4
+  },
+  "seed": 20261203,
+  "source_records": 7405,
+  "split_selection_skips": {
+    "cross_split_title_or_text_overlap": 1
+  },
+  "splits": {
+    "study_dev": {
+      "catalog_paragraphs": 400,
+      "levels": {
+        "hard": 50
+      },
+      "max_paragraph_words": 443,
+      "mean_paragraph_words": 88.09,
+      "min_paragraph_words": 10,
+      "model_rows_four_levels": 200,
+      "position_variant_rows": 500,
+      "questions": 50,
+      "types": {
+        "bridge": 39,
+        "comparison": 11
+      }
+    },
+    "study_test": {
+      "catalog_paragraphs": 1600,
+      "levels": {
+        "hard": 200
+      },
+      "max_paragraph_words": 553,
+      "mean_paragraph_words": 87.95,
+      "min_paragraph_words": 8,
+      "model_rows_four_levels": 800,
+      "position_variant_rows": 2000,
+      "questions": 200,
+      "types": {
+        "bridge": 181,
+        "comparison": 19
+      }
+    }
+  }
+}

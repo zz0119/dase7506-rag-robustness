@@ -1,0 +1,46 @@
+{
+  "expected": 10,
+  "successful": 10,
+  "errors_or_missing": 0,
+  "em": 0.2,
+  "f1": 0.4238095238095238,
+  "mean_input_tokens_success": 318.6,
+  "mean_output_tokens_success": 5.5,
+  "sum_input_tokens_success": 3186,
+  "sum_output_tokens_success": 55,
+  "mean_latency_seconds_success": 6.606588549999993,
+  "complete_support_retained": 1.0,
+  "scoring_version": "hotpot-answer-v1-exact-original-normalization",
+  "input_sha256": "04e76a02fe5cc9f3d3601c5627249f173d9af49ce131c408801300e487d75706",
+  "gold_sha256": "e3c8da1ca3b9d0398e4c92e95810b0530eab0ec2b8d5f43bf7f14928e5007c3c",
+  "predictions_sha256": "9019dda9c8685465ff293de2b75e5e72afc92ef2d50e7d43d5ffb137ed407fce",
+  "independent_questions": 10,
+  "by_type": {
+    "bridge": {
+      "expected": 7,
+      "successful": 7,
+      "errors_or_missing": 0,
+      "em": 0.2857142857142857,
+      "f1": 0.4816326530612245,
+      "mean_input_tokens_success": 345,
+      "mean_output_tokens_success": 5.428571428571429,
+      "sum_input_tokens_success": 2415,
+      "sum_output_tokens_success": 38,
+      "mean_latency_seconds_success": 7.124536057142872,
+      "complete_support_retained": 1.0
+    },
+    "comparison": {
+      "expected": 3,
+      "successful": 3,
+      "errors_or_missing": 0,
+      "em": 0.0,
+      "f1": 0.2888888888888889,
+      "mean_input_tokens_success": 257,
+      "mean_output_tokens_success": 5.666666666666667,
+      "sum_input_tokens_success": 771,
+      "sum_output_tokens_success": 17,
+      "mean_latency_seconds_success": 5.398044366666606,
+      "complete_support_retained": 1.0
+    }
+  }
+}

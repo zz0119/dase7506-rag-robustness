@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "answer_text": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "complete_support_retained": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "config_id": {
+      "type": "string"
+    },
+    "data_version": {
+      "const": "1.0.0"
+    },
+    "em": {
+      "maximum": 1,
+      "minimum": 0,
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "error": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "f1": {
+      "maximum": 1,
+      "minimum": 0,
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "final_paragraph_ids": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "initial_position": {
+      "enum": [
+        "begin",
+        "middle",
+        "end"
+      ]
+    },
+    "input_tokens": {
+      "minimum": 0,
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "k": {
+      "minimum": 1,
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "method": {
+      "enum": [
+        "concat",
+        "rank_all",
+        "top_k"
+      ]
+    },
+    "model": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "noise_count": {
+      "enum": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "output_tokens": {
+      "minimum": 0,
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "preprocess_ms": {
+      "minimum": 0,
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "question_id": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "pending",
+        "ok",
+        "error"
+      ]
+    },
+    "variant_id": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "question_id",
+    "variant_id",
+    "data_version",
+    "config_id",
+    "noise_count",
+    "initial_position",
+    "method",
+    "final_paragraph_ids",
+    "answer_text",
+    "input_tokens",
+    "output_tokens",
+    "status"
+  ],
+  "title": "Suggested downstream run log (not measured results)",
+  "type": "object"
+}

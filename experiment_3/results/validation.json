@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "development_n": 600,
+  "test_n": 1800,
+  "frozen_k": 3,
+  "config_id": "4a9df3d3f90016f245171dab1e50b0d1bc79f43249dbadf485a786c2064c4913",
+  "development_errors": 1,
+  "test_errors": 4,
+  "test_inputs_per_condition": 200,
+  "development_unique_requests": 515,
+  "test_unique_requests": 1680,
+  "test_exact_prompt_reuses": 120,
+  "checks": [
+    "paired coverage",
+    "input order",
+    "prompt hash",
+    "frozen configuration",
+    "inference status",
+    "actual usage",
+    "exact prompt reuse",
+    "EM/F1 recomputation",
+    "complete support",
+    "dev selection"
+  ]
+}

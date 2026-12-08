@@ -1,0 +1,291 @@
+[
+  {
+    "effect": "noise",
+    "direction": "loss",
+    "question_id": "5a7b77d95542997c3ec971a5",
+    "question": "The ninth The Desert Sessions LP was released by by what kind of band?",
+    "gold_answer": "rock band",
+    "supporting_facts": [
+      {
+        "paragraph_id": "p04",
+        "sentence_index": 0,
+        "text": "The ninth The Desert Sessions LP, \"Volume 9: I See You Hearin' Me\", was released in 2003, packaged along with \"\" in a gatefold 10\" album format.",
+        "title": "Volume 9: I See You Hearin' Me"
+      },
+      {
+        "paragraph_id": "p04",
+        "sentence_index": 1,
+        "text": " \"I Wanna Make It wit Chu\" was later released on the Queens of the Stone Age album Era Vulgaris under the title \"Make It wit Chu\".",
+        "title": "Volume 9: I See You Hearin' Me"
+      },
+      {
+        "paragraph_id": "p08",
+        "sentence_index": 0,
+        "text": "Era Vulgaris is the fifth full length studio album by American rock band Queens of the Stone Age.",
+        "title": "Era Vulgaris (album)"
+      }
+    ],
+    "base": {
+      "variant_id": "5a7b77d95542997c3ec971a5__d0__begin",
+      "answer_text": "rock band",
+      "em": 1.0,
+      "f1": 1.0,
+      "paragraph_ids": [
+        "p04",
+        "p08"
+      ],
+      "condition": "d0_begin",
+      "paragraph_titles": [
+        "Volume 9: I See You Hearin' Me",
+        "Era Vulgaris (album)"
+      ]
+    },
+    "target": {
+      "variant_id": "5a7b77d95542997c3ec971a5__d6__begin",
+      "answer_text": "Queens of the Stone Age",
+      "em": 0.0,
+      "f1": 0.0,
+      "paragraph_ids": [
+        "p04",
+        "p08",
+        "p06",
+        "p02",
+        "p03",
+        "p01",
+        "p07",
+        "p05"
+      ],
+      "condition": "d6_begin",
+      "paragraph_titles": [
+        "Volume 9: I See You Hearin' Me",
+        "Era Vulgaris (album)",
+        "Volume 3: Set Coordinates for the White Dwarf!!!",
+        "Volume 10: I Heart Disco",
+        "Volume 6: Black Anvil Ego",
+        "Volume 4: Hard Walls and Little Trips",
+        "Volume 1: Instrumental Driving Music for Felons",
+        "Rekords Rekords"
+      ]
+    }
+  },
+  {
+    "effect": "noise",
+    "direction": "gain",
+    "question_id": "5a7280105542994cef4bc2e4",
+    "question": "Indie studio Jumpship developed what puzzle-platform video game released in July 2010?",
+    "gold_answer": "Limbo",
+    "supporting_facts": [
+      {
+        "paragraph_id": "p01",
+        "sentence_index": 0,
+        "text": "Somerville is an upcoming video game and the debut title by the indie studio Jumpship.",
+        "title": "Somerville (video game)"
+      },
+      {
+        "paragraph_id": "p07",
+        "sentence_index": 0,
+        "text": "Limbo is a puzzle-platform video game developed by independent studio Playdead.",
+        "title": "Limbo (video game)"
+      },
+      {
+        "paragraph_id": "p07",
+        "sentence_index": 1,
+        "text": " The game was released in July 2010 on Xbox Live Arcade, and has since been ported to several other systems, including the PlayStation 3 and Microsoft Windows.",
+        "title": "Limbo (video game)"
+      }
+    ],
+    "source_caveat": "原题把 Jumpship 与 2010 年作品关联，支持文档则把 Limbo 的开发者列为 Playdead，并说明 Jumpship 创始人此前创办 Playdead。题目前提存在不一致，该例只用于展示按原标准答案计分时的输出变化。",
+    "base": {
+      "variant_id": "5a7280105542994cef4bc2e4__d0__begin",
+      "answer_text": "Inside",
+      "em": 0.0,
+      "f1": 0.0,
+      "paragraph_ids": [
+        "p07",
+        "p01"
+      ],
+      "condition": "d0_begin",
+      "paragraph_titles": [
+        "Limbo (video game)",
+        "Somerville (video game)"
+      ]
+    },
+    "target": {
+      "variant_id": "5a7280105542994cef4bc2e4__d6__begin",
+      "answer_text": "Limbo",
+      "em": 1.0,
+      "f1": 1.0,
+      "paragraph_ids": [
+        "p07",
+        "p01",
+        "p03",
+        "p04",
+        "p06",
+        "p05",
+        "p02",
+        "p08"
+      ],
+      "condition": "d6_begin",
+      "paragraph_titles": [
+        "Limbo (video game)",
+        "Somerville (video game)",
+        "Fez (video game)",
+        "The Lost Vikings",
+        "Teslagrad",
+        "Metrico",
+        "Black the Fall",
+        "Antichamber"
+      ]
+    }
+  },
+  {
+    "effect": "position",
+    "direction": "loss",
+    "question_id": "5a728fbd5542992359bc30f8",
+    "question": "Who was convicted of murdering the director of Schoolboy Crush?",
+    "gold_answer": "Harlow Cuadra and Joseph Kerekes",
+    "supporting_facts": [
+      {
+        "paragraph_id": "p08",
+        "sentence_index": 0,
+        "text": "Schoolboy Crush (2004) is a controversial gay pornographic film directed by Bryan Kocis (under the industry name \"Bryan Phillips\"), released on Cobra Video, and cast with Brent Everett and Sean Paul Lockhart under the stage name \"Brent Corrigan\".",
+        "title": "Schoolboy Crush (film)"
+      },
+      {
+        "paragraph_id": "p01",
+        "sentence_index": 2,
+        "text": " Two escorts, Harlow Cuadra and Joseph Kerekes, were charged and convicted for Kocis' murder and subsequently given a sentence of life imprisonment without any possibility of parole.",
+        "title": "Bryan Kocis"
+      }
+    ],
+    "base": {
+      "variant_id": "5a728fbd5542992359bc30f8__d6__begin",
+      "answer_text": "Harlow Cuadra and Joseph Kerekes",
+      "em": 1.0,
+      "f1": 1.0,
+      "paragraph_ids": [
+        "p08",
+        "p01",
+        "p03",
+        "p02",
+        "p05",
+        "p07",
+        "p06",
+        "p04"
+      ],
+      "condition": "d6_begin",
+      "paragraph_titles": [
+        "Schoolboy Crush (film)",
+        "Bryan Kocis",
+        "Randy Roth",
+        "Halftime (song)",
+        "School Boy Crush",
+        "Louise Peete",
+        "Isaac B. Desha",
+        "Edward William Pritchard"
+      ]
+    },
+    "target": {
+      "variant_id": "5a728fbd5542992359bc30f8__d6__middle",
+      "answer_text": "Randy Roth",
+      "em": 0.0,
+      "f1": 0.0,
+      "paragraph_ids": [
+        "p03",
+        "p02",
+        "p05",
+        "p08",
+        "p01",
+        "p07",
+        "p06",
+        "p04"
+      ],
+      "condition": "d6_middle",
+      "paragraph_titles": [
+        "Randy Roth",
+        "Halftime (song)",
+        "School Boy Crush",
+        "Schoolboy Crush (film)",
+        "Bryan Kocis",
+        "Louise Peete",
+        "Isaac B. Desha",
+        "Edward William Pritchard"
+      ]
+    }
+  },
+  {
+    "effect": "position",
+    "direction": "gain",
+    "question_id": "5a7769a35542993569682d8f",
+    "question": "Which documentary was release first, Baghdad ER or The Ten-Year Lunch?",
+    "gold_answer": "The Ten-Year Lunch",
+    "supporting_facts": [
+      {
+        "paragraph_id": "p07",
+        "sentence_index": 0,
+        "text": "Baghdad ER is a documentary released by HBO on May 21, 2006.",
+        "title": "Baghdad ER"
+      },
+      {
+        "paragraph_id": "p05",
+        "sentence_index": 0,
+        "text": "The Ten-Year Lunch: The Wit and Legend of the Algonquin Round Table is a 1987 American documentary film about the Algonquin Round Table, a floating group of writers and actors in the \"Roaring Twenties\" in New York City, which included great names such as Dorothy Parker, Robert Benchley, George S. Kaufman, Edna Ferber, Marc Connelly, Harold Ross and Harpo Marx.",
+        "title": "The Ten-Year Lunch"
+      }
+    ],
+    "base": {
+      "variant_id": "5a7769a35542993569682d8f__d6__begin",
+      "answer_text": "Baghdad ER",
+      "em": 0.0,
+      "f1": 0.0,
+      "paragraph_ids": [
+        "p07",
+        "p05",
+        "p08",
+        "p04",
+        "p03",
+        "p01",
+        "p06",
+        "p02"
+      ],
+      "condition": "d6_begin",
+      "paragraph_titles": [
+        "Baghdad ER",
+        "The Ten-Year Lunch",
+        "Flash Best",
+        "Matthew O'Neill (filmmaker)",
+        "Anant Nag filmography",
+        "About Baghdad",
+        "2007 Iraqi Parliament bombing",
+        "Antenna (GO!GO!7188 album)"
+      ]
+    },
+    "target": {
+      "variant_id": "5a7769a35542993569682d8f__d6__middle",
+      "answer_text": "The Ten-Year Lunch",
+      "em": 1.0,
+      "f1": 1.0,
+      "paragraph_ids": [
+        "p08",
+        "p04",
+        "p03",
+        "p07",
+        "p05",
+        "p01",
+        "p06",
+        "p02"
+      ],
+      "condition": "d6_middle",
+      "paragraph_titles": [
+        "Flash Best",
+        "Matthew O'Neill (filmmaker)",
+        "Anant Nag filmography",
+        "Baghdad ER",
+        "The Ten-Year Lunch",
+        "About Baghdad",
+        "2007 Iraqi Parliament bombing",
+        "Antenna (GO!GO!7188 album)"
+      ]
+    }
+  }
+]

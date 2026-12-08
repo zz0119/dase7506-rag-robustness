@@ -1,0 +1,35 @@
+{
+  "source_path": "D:\\HuaweiMoveData\\Users\\86183\\Desktop\\7506\\Final_Project\\member1_handoff",
+  "source_manifest_sha256": "b7429410c16e7dc469cab6c0e14b636f86fd5297890ecaee49162075dc2ed3cc",
+  "data_version": "1.0.0",
+  "all_manifest_data_hashes_match": true,
+  "checks": {
+    "data/catalog/study_dev.jsonl": true,
+    "data/catalog/study_test.jsonl": true,
+    "data/gold/study_dev.jsonl": true,
+    "data/gold/study_test.jsonl": true,
+    "data/model/study_dev_d0.jsonl": true,
+    "data/model/study_dev_d2.jsonl": true,
+    "data/model/study_dev_d4.jsonl": true,
+    "data/model/study_dev_d6.jsonl": true,
+    "data/model/study_test_d0.jsonl": true,
+    "data/model/study_test_d2.jsonl": true,
+    "data/model/study_test_d4.jsonl": true,
+    "data/model/study_test_d6.jsonl": true,
+    "data/provenance.jsonl": true,
+    "data/selected_source_records.json": true,
+    "data/splits/study_dev_ids.json": true,
+    "data/splits/study_test_ids.json": true,
+    "data/variants/study_dev.jsonl": true,
+    "data/variants/study_test.jsonl": true
+  },
+  "package_sha256_mismatches": [
+    "README_交接说明.md"
+  ],
+  "note": "README differs from shipped checksum; all manifest data files match. Source left unchanged.",
+  "copied_splits": {
+    "study_dev": 50,
+    "study_test": 200
+  },
+  "d0_policy": "Two complete annotated support documents; no extra non-support documents."
+}

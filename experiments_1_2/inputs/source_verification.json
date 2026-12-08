@@ -1,0 +1,45 @@
+{
+  "member1_package": {
+    "listed_files": 45,
+    "mismatches": [
+      "README_交接说明.md"
+    ]
+  },
+  "member2_package": {
+    "listed_files": 87,
+    "mismatches": []
+  },
+  "dataset_version": "1.0.0",
+  "member1_manifest_sha256": "b7429410c16e7dc469cab6c0e14b636f86fd5297890ecaee49162075dc2ed3cc",
+  "member1_data_file_hashes_verified": 18,
+  "splits": {
+    "dev": {
+      "questions": 50,
+      "variants": 500,
+      "baseline_em": 0.54,
+      "baseline_f1": 0.6295238095238096
+    },
+    "test": {
+      "questions": 200,
+      "variants": 2000,
+      "baseline_em": 0.5,
+      "baseline_f1": 0.6359914475768135
+    }
+  },
+  "output_sha256": {
+    "inputs/study_dev.jsonl": "f4508a3b16957695ae5ea2187f0cfdc578678c0b0715c80378a12d60d9c5b0f4",
+    "inputs/gold_dev.jsonl": "e3c8da1ca3b9d0398e4c92e95810b0530eab0ec2b8d5f43bf7f14928e5007c3c",
+    "inputs/member2_dev_d0.jsonl": "3245387099450bdbde4bae9ceeecdc97db45f31acf878a9f39c637b379c79fd8",
+    "inputs/study_test.jsonl": "83860dddbb1c6d518894b13d521341de58b13d77d243adf47cac50bc9d5d168a",
+    "inputs/gold_test.jsonl": "41c917daf2054f62871e224c19e990153d22b9303e005c0e98f3812b2601aaec",
+    "inputs/member2_test_d0.jsonl": "fc75dd88f59acc61f99158475b5e48aad1382898a3fe2913fc429263d017edf0",
+    "inputs/member2_frozen.json": "739efc8aef7b77b7c78e1fc9a4381dd79aba87b41388b073025c33680b6458fa",
+    "vendor/baseline_core.py": "ffae788f95ce3963a492224348a43733bb6bca98abdda9f6d0081d72e5abd70e",
+    "licenses/HotpotQA_SOURCE_AND_LICENSE.md": "d76d7f7dd027f2fb9076af3e0217381caa76fa6e0207817d49c3b2e03d85ffc8",
+    "licenses/member2_CODE_LICENSE.txt": "675f88024249dea5aa9be846b84d99c641085741daa5ac7f85158ff61c34dd28",
+    "licenses/Qwen_APACHE_LICENSE.txt": "5de36594c10839788a8c589443a8ef9d8b8d17c65a1b5807206ae037fc36c6bd",
+    "licenses/llama_cpp_MIT_LICENSE.txt": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+    "licenses/model_sources.json": "b594fa29353d0ef09bf54d2ed929659c8f6ca07b557125357a5d26a1e88ee486",
+    "inputs/member2_asset_manifest.json": "633bbc1ee97b9b7a1a32695dea0b442b0fde70bc733f09ecbb08b892491a7cae"
+  }
+}

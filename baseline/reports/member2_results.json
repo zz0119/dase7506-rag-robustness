@@ -1,0 +1,113 @@
+{
+  "status": "COMPLETE",
+  "date": "2026-12-04",
+  "scope": "Member 2: local d0 baseline only",
+  "model": "Qwen3-4B Q4_K_M",
+  "config_id": "52fd9a970207ccc92a0d26f07333963c2fe34d957783e5322146aee8c3a512a8",
+  "development": {
+    "expected": 50,
+    "successful": 50,
+    "errors_or_missing": 0,
+    "em": 0.54,
+    "f1": 0.6295238095238096,
+    "mean_input_tokens_success": 321.68,
+    "mean_output_tokens_success": 4.62,
+    "sum_input_tokens_success": 16084,
+    "sum_output_tokens_success": 231,
+    "mean_latency_seconds_success": 7.306763304000028,
+    "complete_support_retained": 1.0,
+    "scoring_version": "hotpot-answer-v1-exact-original-normalization",
+    "input_sha256": "f40325b2a70040fbfe24fcb98becc770839156cfe9f02b1d53354114b9f460fa",
+    "gold_sha256": "e3c8da1ca3b9d0398e4c92e95810b0530eab0ec2b8d5f43bf7f14928e5007c3c",
+    "predictions_sha256": "74c5c6c8b50a201a82f4d68d878ce9949663870272ab03f89a7441b69e01b983",
+    "independent_questions": 50,
+    "by_type": {
+      "bridge": {
+        "expected": 39,
+        "successful": 39,
+        "errors_or_missing": 0,
+        "em": 0.6153846153846154,
+        "f1": 0.707936507936508,
+        "mean_input_tokens_success": 332.2307692307692,
+        "mean_output_tokens_success": 4.589743589743589,
+        "sum_input_tokens_success": 12957,
+        "sum_output_tokens_success": 179,
+        "mean_latency_seconds_success": 7.536731969230803,
+        "complete_support_retained": 1.0
+      },
+      "comparison": {
+        "expected": 11,
+        "successful": 11,
+        "errors_or_missing": 0,
+        "em": 0.2727272727272727,
+        "f1": 0.3515151515151515,
+        "mean_input_tokens_success": 284.27272727272725,
+        "mean_output_tokens_success": 4.7272727272727275,
+        "sum_input_tokens_success": 3127,
+        "sum_output_tokens_success": 52,
+        "mean_latency_seconds_success": 6.491419854545463,
+        "complete_support_retained": 1.0
+      }
+    }
+  },
+  "test": {
+    "expected": 200,
+    "successful": 200,
+    "errors_or_missing": 0,
+    "em": 0.5,
+    "f1": 0.6359914475768135,
+    "mean_input_tokens_success": 322.025,
+    "mean_output_tokens_success": 5.47,
+    "sum_input_tokens_success": 64405,
+    "sum_output_tokens_success": 1094,
+    "mean_latency_seconds_success": 7.6838190774999955,
+    "complete_support_retained": 1.0,
+    "scoring_version": "hotpot-answer-v1-exact-original-normalization",
+    "input_sha256": "cd7624fe9d8b0851cf569086ea3cffdb27165f67f259bac0f324efee298ef3ee",
+    "gold_sha256": "41c917daf2054f62871e224c19e990153d22b9303e005c0e98f3812b2601aaec",
+    "predictions_sha256": "1ed19da69ac9c5a1e4273b412f468f0d6fc383a4b7d09324e165b7e8e9679af1",
+    "independent_questions": 200,
+    "by_type": {
+      "bridge": {
+        "expected": 181,
+        "successful": 181,
+        "errors_or_missing": 0,
+        "em": 0.5248618784530387,
+        "f1": 0.662149630752245,
+        "mean_input_tokens_success": 326.0110497237569,
+        "mean_output_tokens_success": 5.447513812154696,
+        "sum_input_tokens_success": 59008,
+        "sum_output_tokens_success": 986,
+        "mean_latency_seconds_success": 7.807773655248623,
+        "complete_support_retained": 1.0
+      },
+      "comparison": {
+        "expected": 19,
+        "successful": 19,
+        "errors_or_missing": 0,
+        "em": 0.2631578947368421,
+        "f1": 0.3868003341687552,
+        "mean_input_tokens_success": 284.05263157894734,
+        "mean_output_tokens_success": 5.684210526315789,
+        "sum_input_tokens_success": 5397,
+        "sum_output_tokens_success": 108,
+        "mean_latency_seconds_success": 6.5029886263156955,
+        "complete_support_retained": 1.0
+      }
+    }
+  },
+  "uncertainty": {
+    "em_wilson_95": [
+      0.43136085960389187,
+      0.5686391403961082
+    ],
+    "f1_question_bootstrap_95": [
+      0.5757748917748917,
+      0.6955770070038363
+    ],
+    "bootstrap_replicates": 2000,
+    "seed": 20261204
+  },
+  "test_tuning": false,
+  "paid_cloud_api_calls": 0
+}

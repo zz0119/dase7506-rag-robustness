@@ -1,0 +1,30 @@
+{
+  "check_count": 18,
+  "checks": [
+    "canonical_source_hash",
+    "compressed_source_hash",
+    "all_data_file_hashes",
+    "manual_exclusion_config_hash",
+    "study_dev_ids_and_counts",
+    "study_dev_source_fidelity_evidence_completeness_noise_filter_neutral_ids",
+    "study_dev_nested_noise_and_position_only_block_movement",
+    "study_dev_model_exports_exact_and_whitelisted",
+    "study_test_ids_and_counts",
+    "study_test_source_fidelity_evidence_completeness_noise_filter_neutral_ids",
+    "study_test_nested_noise_and_position_only_block_movement",
+    "study_test_model_exports_exact_and_whitelisted",
+    "cross_split_question_id_disjoint",
+    "cross_split_normalized_question_disjoint",
+    "cross_split_all_candidate_titles_disjoint",
+    "cross_split_all_candidate_normalized_text_hash_disjoint",
+    "provenance_rows_unique",
+    "provenance_source_sentences_indices_roles"
+  ],
+  "model_export_rows_checked": 1000,
+  "position_variants_checked": 2500,
+  "provenance_rows_checked": 2000,
+  "questions_checked": 250,
+  "scope": "Structural and source-fidelity checks only. No LLM results, EM/F1, or actual token usage.",
+  "semantic_review": "See reports/independent_review.json for limited manual-style inspection; not all 250 questions semantically certified.",
+  "status": "PASS"
+}

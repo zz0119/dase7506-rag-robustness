@@ -1,0 +1,2 @@
+﻿contrast,base,target,n,em_delta_pp,em_ci_low_pp,em_ci_high_pp,f1_delta_pp,f1_ci_low_pp,f1_ci_high_pp,em_loss,em_gain,em_same,normalized_answer_changed
+historical,member2_d0_begin,member3_d0_begin,200,0.0,-2.0,2.0,0.2694444444444444,-0.9166666666666667,1.625,2,2,196,9

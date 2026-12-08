@@ -1,0 +1,30 @@
+{
+  "dataset_version": "1.0.0",
+  "source_zips": {
+    "member1_handoff.zip": "f86c1b7c3146d0704a8d400c58c4e82412a92c2db87ef37aca6e5c45ea034bd7",
+    "member2_handoff.zip": "450aa50d1dbb1b7b24ae3cf5330a7d62e1ea5adc5e52ae6644274ea84a20430b",
+    "member3_handoff.zip": "097beeca0704588d8d151da0730b85916f372c36cbed42df8cff79fb4d4f4700"
+  },
+  "inputs_sha256": {
+    "vendor/baseline_core.py": "ffae788f95ce3963a492224348a43733bb6bca98abdda9f6d0081d72e5abd70e",
+    "configs/member2_frozen.json": "739efc8aef7b77b7c78e1fc9a4381dd79aba87b41388b073025c33680b6458fa",
+    "configs/member2_asset_manifest.json": "633bbc1ee97b9b7a1a32695dea0b442b0fde70bc733f09ecbb08b892491a7cae",
+    "configs/member3_run_manifest.json": "f5be02373ff918dcd7392d2b1b16e32aa2184c3729988e3c105ab3ca62d2c7c1",
+    "licenses/HotpotQA_SOURCE_AND_LICENSE.md": "d76d7f7dd027f2fb9076af3e0217381caa76fa6e0207817d49c3b2e03d85ffc8",
+    "licenses/member2_CODE_LICENSE.txt": "675f88024249dea5aa9be846b84d99c641085741daa5ac7f85158ff61c34dd28",
+    "licenses/llama_cpp_MIT_LICENSE.txt": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+    "licenses/Qwen_APACHE_LICENSE.txt": "5de36594c10839788a8c589443a8ef9d8b8d17c65a1b5807206ae037fc36c6bd",
+    "inputs/study_dev.jsonl": "87477e960cca22c5cd4011761c58d65cf24f2c5789d0ac75224e9fb064364ad1",
+    "inputs/gold_dev.jsonl": "e3c8da1ca3b9d0398e4c92e95810b0530eab0ec2b8d5f43bf7f14928e5007c3c",
+    "inputs/study_test.jsonl": "5b77b7c36a596f9289d971629e32c2e2ae6f0c9d89d9ce88ab0b20e24814aa6f",
+    "inputs/gold_test.jsonl": "41c917daf2054f62871e224c19e990153d22b9303e005c0e98f3812b2601aaec"
+  },
+  "position": "middle",
+  "noise_counts": [
+    2,
+    4,
+    6
+  ],
+  "dev_variants": 150,
+  "test_variants": 600
+}

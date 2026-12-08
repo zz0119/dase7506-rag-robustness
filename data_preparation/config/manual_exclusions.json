@@ -1,0 +1,18 @@
+{
+  "5ae1e4e2554299492dc91bab": {
+    "reason": "source_answer_target_mismatch",
+    "description": "The question asks which club Michael Whitham managed, but the source answer is an entire club-description sentence; exclude rather than rewrite the scoring target."
+  },
+  "5ac02d59554299294b218f3b": {
+    "reason": "source_answer_target_mismatch",
+    "description": "The cause-of-death question has a long source answer including age and a whole clause; exclude rather than rewrite the original scoring target."
+  },
+  "5a855ca15542992a431d1b12": {
+    "reason": "source_question_evidence_mismatch",
+    "description": "The question requests other actresses, while the supplied support provides a co-star list without supporting that gender restriction."
+  },
+  "5a8c8828554299653c1aa0ae": {
+    "reason": "indirect_support_in_non_gold_document",
+    "description": "A non-gold paragraph, Baron Howard of Glossop, indirectly identifies the answer through an eldest-son relationship despite passing explicit-answer filtering."
+  }
+}

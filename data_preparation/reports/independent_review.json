@@ -1,0 +1,866 @@
+{
+  "review_date": "2026-12-03",
+  "review_type": "independent_agent_code_and_sample_content_review",
+  "status": "completed_for_final_release",
+  "scope": {
+    "code_files": [
+      "scripts/build_dataset.py",
+      "scripts/common.py"
+    ],
+    "initial_content_sample_size": 20,
+    "initial_sampling_rule": "First 10: five per split, ascending SHA256('independent-review-20261203:' + question_id). Additional 10: remaining records sorted by descending whitespace answer word count, then question_id.",
+    "content_read": "For every sampled question, read question, official answer, both complete support paragraphs and all six complete noise paragraphs. Automated source checks compare paragraphs and every supporting-fact sentence with the bundled canonical source.",
+    "final_current_dataset_sample_size": 20,
+    "human_review_claim": false,
+    "model_experiments_run": false,
+    "final_sample_selection": "Retain 17 still-selected questions from the first 20 content inspections; replace excluded three with 5ae4db9c55429908b6326492, 5a728fbd5542992359bc30f8 and 5a8c4c625542995e66a475a1, each read in full (both support and all six noise paragraphs). Four excluded historical records are tracked separately and are not counted in the final 20.",
+    "final_sample_caveat": "Partly targeted toward long answers; not a random prevalence estimate."
+  },
+  "initial_script_sha256": {
+    "scripts/build_dataset.py": "d7b91c18b1bde7f06d588bfb8475265135de0f81faf5475eb5d5e32ae90a9840",
+    "scripts/common.py": "e9a95278e50ffda2d53680fcc5128d64baaf1d1f4a554cb0a01892251f5efe5d"
+  },
+  "code_review": [
+    {
+      "topic": "evidence_preservation",
+      "observation": "prepare() selects the two source context paragraphs identified by supporting_facts, preserves full paragraph content and context order, and exports every source fact with original sentence index and text. This preserves source-annotated support, rather than proving logical minimality.",
+      "status": "no_obvious_implementation_error_found"
+    },
+    {
+      "topic": "nested_noise_and_position",
+      "observation": "Per-question SHA256 ordering selects six eligible source noise paragraphs. Each d0/d2/d4/d6 condition uses a prefix of the same sequence. arrange() moves the full evidence block while preserving evidence internal order and noise relative order.",
+      "status": "no_obvious_implementation_error_found"
+    },
+    {
+      "topic": "split_and_neutral_ids",
+      "observation": "Question IDs and normalized questions are deduplicated. All selected study_test paragraph normalized titles and normalized-text hashes are checked against study_dev. Paragraph IDs use a separate title-based hash order without evidence/noise role in their labels. This does not guarantee topic/entity independence or semantic near-duplicate isolation.",
+      "status": "no_obvious_implementation_error_found"
+    },
+    {
+      "topic": "normalization_and_aliases",
+      "observation": "Initial filtering checked only the complete normalized official answer. NFKC, lowercase, ASCII punctuation removal, article removal and whitespace collapse are deterministic, but cannot detect every nickname, abbreviation, transliteration, partial answer, paraphrase or indirect supporting relation. Final code adds contained support-title aliases and stores the exact construction filter list in gold. This metadata is not an evaluation alias list.",
+      "status": "concrete_short_name_gap_fixed_and_sample_rechecked"
+    },
+    {
+      "topic": "source_manifest_integrity",
+      "observation": "Final build_dataset.py enforces the locked canonical decompressed source SHA256 before building, preventing custom --source contents from being mislabeled with fixed mirror provenance.",
+      "status": "fixed_in_final_code"
+    },
+    {
+      "topic": "model_and_ranker_input",
+      "observation": "Model exports omit answer, evidence-role and support-sentence labels; labels remain in gold/provenance. Experiment metadata includes noise_count and position, so downstream prompt rendering and rankers must whitelist question and visible paragraph fields rather than serialize all orchestration metadata.",
+      "status": "downstream_usage_requirement"
+    }
+  ],
+  "findings_and_actions": [
+    {
+      "finding_id": "F01",
+      "severity": "material_data_quality",
+      "question_id": "5a77ddb855429967ab1052d8",
+      "split_at_discovery": "study_test",
+      "observation": "Official answer is Cynthia Ann Stephanie \"Cyndi\" Lauper. Initial noise p02, True Colors (concert tour), directly names Cyndi Lauper. Complete-answer-only matching misses this shorter name.",
+      "requested_action": "Add traceable offline title-alias filtering; check all generated aliases against noise title and body. Preserve aliases as construction metadata only, not as automatic evaluation aliases.",
+      "fix_observed": "noise_filter_answers() now removes parenthetical disambiguators from support titles and adds a normalized title if it is a whole contiguous token sequence within the official answer and has at least three normalized characters. Cyndi Lauper qualifies.",
+      "final_verification": "Verified fixed in final release. Gold noise_filter_answers includes Cyndi Lauper; formerly leaking True Colors (concert tour) paragraph is absent from current six noises. All six current noises were reread."
+    },
+    {
+      "finding_id": "F02",
+      "severity": "source_answer_quality",
+      "question_id": "5ac02d59554299294b218f3b",
+      "split_at_discovery": "study_test",
+      "observation": "Question asks what Aadesh Shrivastava died from at age 51. Official answer is 'he turned 51, he died of cancer'. A concise correct answer 'cancer' would fail EM and receive reduced token F1 owing to extra words in the source answer.",
+      "requested_action": "Prefer a recorded exclusion over silently rewriting official gold.",
+      "parent_action": "Parent committed to adding config/manual_exclusions.json and rebuilding.",
+      "final_verification": "Recorded in config/manual_exclusions.json; absent from both final catalog and gold splits."
+    },
+    {
+      "finding_id": "F03",
+      "severity": "source_question_quality",
+      "question_id": "5a855ca15542992a431d1b12",
+      "split_at_discovery": "study_test",
+      "observation": "Question asks for three 'other actresses', while the support paragraph supplies a co-star list Liu Ye, Yu Shaoqun and Leon Lai. The question's gender condition is not supported by the supplied evidence and is inconsistent with the intended co-star answer.",
+      "requested_action": "Conservatively exclude with a recorded source-question-quality reason, rather than edit the source question.",
+      "parent_action": "Parent committed to adding config/manual_exclusions.json and rebuilding.",
+      "final_verification": "Recorded in config/manual_exclusions.json; absent from both final catalog and gold splits."
+    },
+    {
+      "finding_id": "F04",
+      "severity": "indirect_semantic_support",
+      "question_id": "5a8c8828554299653c1aa0ae",
+      "split_at_discovery": "study_dev",
+      "observation": "Noise Baron Howard of Glossop describes 'Their eldest son, Miles' and his succession to the dukedom of Norfolk. It indirectly refers to the answer person despite not containing the full answer/title string. This is not a full literal answer leak, but provides overlapping answer-entity information.",
+      "requested_action": "Record the residual semantic filtering limit; parent elected to exclude this question conservatively.",
+      "parent_action": "Parent committed to adding config/manual_exclusions.json and rebuilding.",
+      "final_verification": "Recorded in config/manual_exclusions.json; absent from both final catalog and gold splits."
+    },
+    {
+      "finding_id": "F05",
+      "severity": "minor_source_typo_retained",
+      "question_id": "5ae20e265542994d89d5b325",
+      "split_at_discovery": "study_dev",
+      "observation": "Source question says 'Wild Woman of Buttle', while Mary MacLane support says 'Wild Woman of Butte'. The two-paragraph relation to James G. Kiernan remains interpretable.",
+      "action": "Retain the source wording unchanged and disclose the source typo; do not silently correct only this question.",
+      "final_verification": "Retained unchanged and source typo disclosed."
+    },
+    {
+      "finding_id": "F06",
+      "severity": "source_answer_quality",
+      "question_id": "5ae1e4e2554299492dc91bab",
+      "split_at_discovery": "study_test",
+      "observation": "Question asks which club Michael Whitham briefly managed, while official gold is the full sentence Gainsborough Trinity Football Club is a football club based in Gainsborough, Lincolnshire, England. A correct short club name would fail EM and receive reduced F1.",
+      "action": "Recorded source_answer_target_mismatch exclusion; source gold not silently rewritten.",
+      "final_verification": "Verified config entry exists and question is absent from both final catalog/gold splits."
+    }
+  ],
+  "initial_content_observations": [
+    {
+      "question_id": "5ae4903855429913cc2044a0",
+      "split": "study_dev",
+      "observation": "Both Woodstock (film) and American Dream (film) explicitly say documentary film. Six noises discuss songs, an album, books and an artist; no obvious additional answer or direct contradiction observed."
+    },
+    {
+      "question_id": "5ae20e265542994d89d5b325",
+      "split": "study_dev",
+      "observation": "Mary MacLane nickname links to Kiernan's discussion of her disciple. All support retained; source Buttle/Butte typo disclosed as F05. Six noises do not obviously answer this relation."
+    },
+    {
+      "question_id": "5a8d18fb5542994ba4e3dbf2",
+      "split": "study_dev",
+      "observation": "Annie Duke's 2004 bracelet links to Epic Poker League's Commissioner role. Other poker noises contain relevant vocabulary but no obvious answer to this role question."
+    },
+    {
+      "question_id": "5ac259585542992f1f2b3868",
+      "split": "study_dev",
+      "observation": "Erik Watts paragraph names father Bill Watts; Bill paragraph states May 5, 1939. Other birth dates and Watts-related snippets do not obviously supply the requested father/date relation."
+    },
+    {
+      "question_id": "5ab8cd3d5542991b5579f009",
+      "split": "study_dev",
+      "observation": "Peter Gifford membership links to Midnight Oil's name being drawn out of a hat. Other bands and titles use overlapping vocabulary but no obvious target naming explanation."
+    },
+    {
+      "question_id": "5a87964c5542996e4f30885f",
+      "split": "study_test",
+      "observation": "Romans lists Niveda Thomas; the other support is titled Niveda Thomas and begins Nivetha Thomas, documenting a source name-spelling variant. Six other actress/film snippets do not obviously name the answer."
+    },
+    {
+      "question_id": "5abb2f2f554299232ef4a3d7",
+      "split": "study_test",
+      "observation": "Fosdick paragraph names Riverside Church; Riverside gives opening October 5, 1930. Long church biographies supply competing dates but no obvious target opening date."
+    },
+    {
+      "question_id": "5adc0644554299438c868d08",
+      "split": "study_test",
+      "observation": "Mary Jo Catlett links Pearl Gallagher and Mrs. Puff; Mrs. Puff gives debut 1999. Other Diff'rent Strokes snippets do not obviously give the target debut year."
+    },
+    {
+      "question_id": "5a77a9df55429967ab10521c",
+      "split": "study_test",
+      "observation": "Surprised by Joy names C. S. Lewis and Lewis paragraph gives full name and November 1898 birth. Other authors or November 1898 births are plausible distractors without the target author/book relation."
+    },
+    {
+      "question_id": "5a77ddb855429967ab1052d8",
+      "split": "study_test",
+      "observation": "Support gives tour artist, full name and debut album. Initial six noises include shortened answer Cyndi Lauper in True Colors (concert tour); F01 records correction request."
+    },
+    {
+      "question_id": "5a8b20335542996c9b8d5fb3",
+      "split": "study_test",
+      "observation": "Hornets season names Muggsy Bogues; Bogues paragraph states shortest NBA player and Sting coach. Six basketball noises do not obviously supply that distinction."
+    },
+    {
+      "question_id": "5a7e08305542995f4f4023ab",
+      "split": "study_test",
+      "observation": "Al-Karaji circa 953 is earlier than Ikeda 1926; full answer is preserved despite transliteration/diacritic variation in title. No obvious name or birth-order answer in six noises."
+    },
+    {
+      "question_id": "5a7d7d895542995f4f402281",
+      "split": "study_test",
+      "observation": "Phil Dawson support points to Adam Vinatieri; Vinatieri explicitly states scoring 1,000 points with two teams. Text refers to the 2016 season and is used as a historical source snapshot, not a claim about the current oldest NFL player."
+    },
+    {
+      "question_id": "5a855ca15542992a431d1b12",
+      "split": "study_test",
+      "observation": "Liu Yifei/Crystal Liu and Night Peacock support the co-star list, but question uses problematic 'other actresses'; excluded-source issue F03."
+    },
+    {
+      "question_id": "5ac02d59554299294b218f3b",
+      "split": "study_test",
+      "observation": "Film composer and death from cancer are supported; verbose official gold mismatches a concise cause-of-death target, F02. No obvious full answer in six noises."
+    },
+    {
+      "question_id": "5ae49b705542995ad6573dbc",
+      "split": "study_test",
+      "observation": "Adolf Bestelmeyer is described as German; Germans paragraph provides Germany and Central Europe. Six noises include a German-cities article and nationality law snippets but do not state the complete requested origin. Nationality/ethnicity wording remains a source formulation limitation."
+    },
+    {
+      "question_id": "5a8c8828554299653c1aa0ae",
+      "split": "study_dev",
+      "observation": "Father relation and Army general description are supported. Baron Howard of Glossop indirectly describes Miles, producing semantic overlap beyond the literal filter; F04."
+    },
+    {
+      "question_id": "5a8ce88c55429941ae14df3b",
+      "split": "study_dev",
+      "observation": "James FitzJames support names mother Arabella Churchill, sister of 1st Duke of Marlborough; Churchill support maps title to John Churchill. Duke of Berwick noise repeats the mother relation but does not identify the requested brother, so it offers partial contextual overlap rather than the complete answer."
+    },
+    {
+      "question_id": "5a9057795542990a984935f7",
+      "split": "study_test",
+      "observation": "The Park links to The Secret World, which explicitly gives MMORPG genre. Other game snippets include partial genre vocabulary but not the target game relation; no obvious complete target answer."
+    },
+    {
+      "question_id": "5a7115475542994082a3e56d",
+      "split": "study_test",
+      "observation": "Lupita Nyong'o support gives Kenyan-Mexican identity/Hampshire; Force Awakens gives 2015 and cast. Six Hampshire-related noises do not obviously provide the target film."
+    }
+  ],
+  "final_sample_source_checks": [
+    {
+      "question_id": "5ae4903855429913cc2044a0",
+      "split": "study_dev",
+      "support_titles": [
+        "American Dream (film)",
+        "Woodstock (film)"
+      ],
+      "noise_titles": [
+        "Call the Police (LCD Soundsystem song)",
+        "An American Dream (song)",
+        "The Street (novel)",
+        "Fear and Loathing in Las Vegas",
+        "Sung-ho Choi",
+        "American Dream (LCD Soundsystem album)"
+      ],
+      "all_eight_paragraphs_match_canonical_source": true,
+      "all_supporting_facts_preserved_exactly": true,
+      "support_titles_match_source": true,
+      "support_context_order_preserved": true,
+      "two_supports_six_noise_eight_unique_paragraphs": true,
+      "noise_has_no_source_gold_title": true,
+      "no_full_answer_or_generated_title_alias_in_noise": true,
+      "all_four_begin_exports_match_prefix_order": true
+    },
+    {
+      "question_id": "5ae20e265542994d89d5b325",
+      "split": "study_dev",
+      "support_titles": [
+        "James G. Kiernan",
+        "Mary MacLane"
+      ],
+      "noise_titles": [
+        "Dawud Salahuddin",
+        "Doxbin",
+        "Jungle Woman",
+        "Ralph Austin Bard",
+        "The Jungle Captive",
+        "Wild Man of the Navidad"
+      ],
+      "all_eight_paragraphs_match_canonical_source": true,
+      "all_supporting_facts_preserved_exactly": true,
+      "support_titles_match_source": true,
+      "support_context_order_preserved": true,
+      "two_supports_six_noise_eight_unique_paragraphs": true,
+      "noise_has_no_source_gold_title": true,
+      "no_full_answer_or_generated_title_alias_in_noise": true,
+      "all_four_begin_exports_match_prefix_order": true
+    },
+    {
+      "question_id": "5a8d18fb5542994ba4e3dbf2",
+      "split": "study_dev",
+      "support_titles": [
+        "Annie Duke",
+        "Epic Poker League"
+      ],
+      "noise_titles": [
+        "2011 World Series of Poker Europe",
+        "Marcel Vonk",
+        "Luis Velador",
+        "Matt Graham (poker player)",
+        "Tristan Wade",
+        "World Series of Poker bracelet"
+      ],
+      "all_eight_paragraphs_match_canonical_source": true,
+      "all_supporting_facts_preserved_exactly": true,
+      "support_titles_match_source": true,
+      "support_context_order_preserved": true,
+      "two_supports_six_noise_eight_unique_paragraphs": true,
+      "noise_has_no_source_gold_title": true,
+      "no_full_answer_or_generated_title_alias_in_noise": true,
+      "all_four_begin_exports_match_prefix_order": true
+    },
+    {
+      "question_id": "5ac259585542992f1f2b3868",
+      "split": "study_dev",
+      "support_titles": [
+        "Bill Watts",
+        "Erik Watts"
+      ],
+      "noise_titles": [
+        "James Prinsep Beadle",
+        "Ockelbo-Lundgren",
+        "Vicki Fowler",
+        "Shystie",
+        "Nathaniel Gist",
+        "Angela Lonsdale"
+      ],
+      "all_eight_paragraphs_match_canonical_source": true,
+      "all_supporting_facts_preserved_exactly": true,
+      "support_titles_match_source": true,
+      "support_context_order_preserved": true,
+      "two_supports_six_noise_eight_unique_paragraphs": true,
+      "noise_has_no_source_gold_title": true,
+      "no_full_answer_or_generated_title_alias_in_noise": true,
+      "all_four_begin_exports_match_prefix_order": true
+    },
+    {
+      "question_id": "5ab8cd3d5542991b5579f009",
+      "split": "study_dev",
+      "support_titles": [
+        "Midnight Oil",
+        "Peter Gifford"
+      ],
+      "noise_titles": [
+        "Come On, Come In",
+        "The Chosen Few (1980's Australian Band)",
+        "Kill Casino",
+        "The Atlantics",
+        "...And Out Come the Wolves",
+        "Saving Forever"
+      ],
+      "all_eight_paragraphs_match_canonical_source": true,
+      "all_supporting_facts_preserved_exactly": true,
+      "support_titles_match_source": true,
+      "support_context_order_preserved": true,
+      "two_supports_six_noise_eight_unique_paragraphs": true,
+      "noise_has_no_source_gold_title": true,
+      "no_full_answer_or_generated_title_alias_in_noise": true,
+      "all_four_begin_exports_match_prefix_order": true
+    },
+    {
+      "question_id": "5a87964c5542996e4f30885f",
+      "split": "study_test",
+      "support_titles": [
+        "Romans (2013 film)",
+        "Niveda Thomas"
+      ],
+      "noise_titles": [
+        "Hari Teja",
+        "Thakita Thakita",
+        "Mamilla Shailaja Priya",
+        "Anushka Shetty filmography",
+        "List of awards and nominations received by Asin",
+        "Krishna Kumari (actress)"
+      ],
+      "all_eight_paragraphs_match_canonical_source": true,
+      "all_supporting_facts_preserved_exactly": true,
+      "support_titles_match_source": true,
+      "support_context_order_preserved": true,
+      "two_supports_six_noise_eight_unique_paragraphs": true,
+      "noise_has_no_source_gold_title": true,
+      "no_full_answer_or_generated_title_alias_in_noise": true,
+      "all_four_begin_exports_match_prefix_order": true
+    },
+    {
+      "question_id": "5abb2f2f554299232ef4a3d7",
+      "split": "study_test",
+      "support_titles": [
+        "Harry Emerson Fosdick",
+        "Riverside Church"
+      ],
+      "noise_titles": [
+        "Harry E. Rowbottom",
+        "American Friends of the Middle East",
+        "Harry Vail",
+        "Beersville, New Brunswick",
+        "Stewart Cleveland Cureton",
+        "Suncreek United Methodist Church"
+      ],
+      "all_eight_paragraphs_match_canonical_source": true,
+      "all_supporting_facts_preserved_exactly": true,
+      "support_titles_match_source": true,
+      "support_context_order_preserved": true,
+      "two_supports_six_noise_eight_unique_paragraphs": true,
+      "noise_has_no_source_gold_title": true,
+      "no_full_answer_or_generated_title_alias_in_noise": true,
+      "all_four_begin_exports_match_prefix_order": true
+    },
+    {
+      "question_id": "5adc0644554299438c868d08",
+      "split": "study_test",
+      "support_titles": [
+        "Mary Jo Catlett",
+        "Mrs. Puff"
+      ],
+      "noise_titles": [
+        "Diff'rent Strokes",
+        "Todd Bridges",
+        "Shavar Ross",
+        "Gordon Jump",
+        "Bonar Bain",
+        "Mario Castañeda"
+      ],
+      "all_eight_paragraphs_match_canonical_source": true,
+      "all_supporting_facts_preserved_exactly": true,
+      "support_titles_match_source": true,
+      "support_context_order_preserved": true,
+      "two_supports_six_noise_eight_unique_paragraphs": true,
+      "noise_has_no_source_gold_title": true,
+      "no_full_answer_or_generated_title_alias_in_noise": true,
+      "all_four_begin_exports_match_prefix_order": true
+    },
+    {
+      "question_id": "5a77a9df55429967ab10521c",
+      "split": "study_test",
+      "support_titles": [
+        "C. S. Lewis",
+        "Surprised by Joy"
+      ],
+      "noise_titles": [
+        "Robert Edric",
+        "Oriwa Tahupotiki Haddon",
+        "Mary Eliza Haweis",
+        "Elizabeth von Arnim",
+        "Barbara Trapido",
+        "Walter Karig"
+      ],
+      "all_eight_paragraphs_match_canonical_source": true,
+      "all_supporting_facts_preserved_exactly": true,
+      "support_titles_match_source": true,
+      "support_context_order_preserved": true,
+      "two_supports_six_noise_eight_unique_paragraphs": true,
+      "noise_has_no_source_gold_title": true,
+      "no_full_answer_or_generated_title_alias_in_noise": true,
+      "all_four_begin_exports_match_prefix_order": true
+    },
+    {
+      "question_id": "5a77ddb855429967ab1052d8",
+      "split": "study_test",
+      "support_titles": [
+        "Cyndi Lauper",
+        "True Colors World Tour"
+      ],
+      "noise_titles": [
+        "True Colors Tour (Zedd)",
+        "True Colors (Zedd and Kesha song)",
+        "List of Demi Lovato live performances",
+        "Ras Kimono",
+        "Kenny Leon's True Colors Theatre Company",
+        "List of Beyoncé live performances"
+      ],
+      "all_eight_paragraphs_match_canonical_source": true,
+      "all_supporting_facts_preserved_exactly": true,
+      "support_titles_match_source": true,
+      "support_context_order_preserved": true,
+      "two_supports_six_noise_eight_unique_paragraphs": true,
+      "noise_has_no_source_gold_title": true,
+      "no_full_answer_or_generated_title_alias_in_noise": true,
+      "all_four_begin_exports_match_prefix_order": true
+    },
+    {
+      "question_id": "5a8b20335542996c9b8d5fb3",
+      "split": "study_test",
+      "support_titles": [
+        "1992–93 Charlotte Hornets season",
+        "Muggsy Bogues"
+      ],
+      "noise_titles": [
+        "Charlotte Hornets",
+        "Ayana Walker",
+        "List of Texas Tech Lady Raiders in the WNBA Draft",
+        "Charlotte Hornets draft history",
+        "List of Charlotte Hornets seasons",
+        "2014–15 Charlotte Hornets season"
+      ],
+      "all_eight_paragraphs_match_canonical_source": true,
+      "all_supporting_facts_preserved_exactly": true,
+      "support_titles_match_source": true,
+      "support_context_order_preserved": true,
+      "two_supports_six_noise_eight_unique_paragraphs": true,
+      "noise_has_no_source_gold_title": true,
+      "no_full_answer_or_generated_title_alias_in_noise": true,
+      "all_four_begin_exports_match_prefix_order": true
+    },
+    {
+      "question_id": "5a7e08305542995f4f4023ab",
+      "split": "study_test",
+      "support_titles": [
+        "Al-Karaji",
+        "Masatoshi Gündüz Ikeda"
+      ],
+      "noise_titles": [
+        "Augustine of Canterbury",
+        "Masatoshi Ono",
+        "Masatoshi Ishida",
+        "Motohisa Ikeda",
+        "Despoina",
+        "Masatoshi Ichikawa"
+      ],
+      "all_eight_paragraphs_match_canonical_source": true,
+      "all_supporting_facts_preserved_exactly": true,
+      "support_titles_match_source": true,
+      "support_context_order_preserved": true,
+      "two_supports_six_noise_eight_unique_paragraphs": true,
+      "noise_has_no_source_gold_title": true,
+      "no_full_answer_or_generated_title_alias_in_noise": true,
+      "all_four_begin_exports_match_prefix_order": true
+    },
+    {
+      "question_id": "5a7d7d895542995f4f402281",
+      "split": "study_test",
+      "support_titles": [
+        "Adam Vinatieri",
+        "Phil Dawson"
+      ],
+      "noise_titles": [
+        "Alvin Wistert",
+        "Giuseppe Romano",
+        "Mark Recchi",
+        "Ned Hughes",
+        "Lyn Carpenter",
+        "Jakov Surać"
+      ],
+      "all_eight_paragraphs_match_canonical_source": true,
+      "all_supporting_facts_preserved_exactly": true,
+      "support_titles_match_source": true,
+      "support_context_order_preserved": true,
+      "two_supports_six_noise_eight_unique_paragraphs": true,
+      "noise_has_no_source_gold_title": true,
+      "no_full_answer_or_generated_title_alias_in_noise": true,
+      "all_four_begin_exports_match_prefix_order": true
+    },
+    {
+      "question_id": "5ae49b705542995ad6573dbc",
+      "split": "study_test",
+      "support_titles": [
+        "Germans",
+        "Adolf Bestelmeyer"
+      ],
+      "noise_titles": [
+        "Japanese nationality law",
+        "British Nationality (Hong Kong) Selection Scheme",
+        "Fuhrer city",
+        "Korean nationality",
+        "Nationality law of the People's Republic of China",
+        "Multiple citizenship"
+      ],
+      "all_eight_paragraphs_match_canonical_source": true,
+      "all_supporting_facts_preserved_exactly": true,
+      "support_titles_match_source": true,
+      "support_context_order_preserved": true,
+      "two_supports_six_noise_eight_unique_paragraphs": true,
+      "noise_has_no_source_gold_title": true,
+      "no_full_answer_or_generated_title_alias_in_noise": true,
+      "all_four_begin_exports_match_prefix_order": true
+    },
+    {
+      "question_id": "5a8ce88c55429941ae14df3b",
+      "split": "study_dev",
+      "support_titles": [
+        "John Churchill, 1st Duke of Marlborough",
+        "James FitzJames, 1st Duke of Berwick"
+      ],
+      "noise_titles": [
+        "James Fitzjames Stephen",
+        "Duke of Fitz-James",
+        "Duke of Berwick",
+        "James Stephen (British politician)",
+        "James Butler, 2nd Duke of Ormonde",
+        "James Fitzjames"
+      ],
+      "all_eight_paragraphs_match_canonical_source": true,
+      "all_supporting_facts_preserved_exactly": true,
+      "support_titles_match_source": true,
+      "support_context_order_preserved": true,
+      "two_supports_six_noise_eight_unique_paragraphs": true,
+      "noise_has_no_source_gold_title": true,
+      "no_full_answer_or_generated_title_alias_in_noise": true,
+      "all_four_begin_exports_match_prefix_order": true
+    },
+    {
+      "question_id": "5a9057795542990a984935f7",
+      "split": "study_test",
+      "support_titles": [
+        "The Secret World",
+        "The Park (video game)"
+      ],
+      "noise_titles": [
+        "Caprivi Game Park",
+        "Spoons",
+        "Bubsy in Claws Encounters of the Furred Kind",
+        "Jackson Lake Ranger Station",
+        "List of Yu-Gi-Oh! episodes",
+        "Megami Tensei Gaiden: Last Bible"
+      ],
+      "all_eight_paragraphs_match_canonical_source": true,
+      "all_supporting_facts_preserved_exactly": true,
+      "support_titles_match_source": true,
+      "support_context_order_preserved": true,
+      "two_supports_six_noise_eight_unique_paragraphs": true,
+      "noise_has_no_source_gold_title": true,
+      "no_full_answer_or_generated_title_alias_in_noise": true,
+      "all_four_begin_exports_match_prefix_order": true
+    },
+    {
+      "question_id": "5a7115475542994082a3e56d",
+      "split": "study_test",
+      "support_titles": [
+        "Lupita Nyong'o",
+        "Star Wars: The Force Awakens"
+      ],
+      "noise_titles": [
+        "Chris Spirou",
+        "Charles Longsworth",
+        "Joshua Seth",
+        "Edward Thomson Fairchild",
+        "Jason Salkey",
+        "Hellenic American University"
+      ],
+      "all_eight_paragraphs_match_canonical_source": true,
+      "all_supporting_facts_preserved_exactly": true,
+      "support_titles_match_source": true,
+      "support_context_order_preserved": true,
+      "two_supports_six_noise_eight_unique_paragraphs": true,
+      "noise_has_no_source_gold_title": true,
+      "no_full_answer_or_generated_title_alias_in_noise": true,
+      "all_four_begin_exports_match_prefix_order": true
+    },
+    {
+      "question_id": "5ae4db9c55429908b6326492",
+      "split": "study_test",
+      "support_titles": [
+        "Khalifa International Stadium",
+        "2019 World Championships in Athletics"
+      ],
+      "noise_titles": [
+        "Lauren Fleshman",
+        "2012 in athletics (track and field)",
+        "IAAF World U20 Championships",
+        "Emanuele Fuamatu",
+        "Ilya Shkurenyov",
+        "Australian Athletics Team"
+      ],
+      "all_eight_paragraphs_match_canonical_source": true,
+      "all_supporting_facts_preserved_exactly": true,
+      "support_titles_match_source": true,
+      "support_context_order_preserved": true,
+      "two_supports_six_noise_eight_unique_paragraphs": true,
+      "noise_has_no_source_gold_title": true,
+      "no_full_answer_or_generated_title_alias_in_noise": true,
+      "all_four_begin_exports_match_prefix_order": true
+    },
+    {
+      "question_id": "5a728fbd5542992359bc30f8",
+      "split": "study_test",
+      "support_titles": [
+        "Schoolboy Crush (film)",
+        "Bryan Kocis"
+      ],
+      "noise_titles": [
+        "Randy Roth",
+        "Halftime (song)",
+        "School Boy Crush",
+        "Louise Peete",
+        "Isaac B. Desha",
+        "Edward William Pritchard"
+      ],
+      "all_eight_paragraphs_match_canonical_source": true,
+      "all_supporting_facts_preserved_exactly": true,
+      "support_titles_match_source": true,
+      "support_context_order_preserved": true,
+      "two_supports_six_noise_eight_unique_paragraphs": true,
+      "noise_has_no_source_gold_title": true,
+      "no_full_answer_or_generated_title_alias_in_noise": true,
+      "all_four_begin_exports_match_prefix_order": true
+    },
+    {
+      "question_id": "5a8c4c625542995e66a475a1",
+      "split": "study_test",
+      "support_titles": [
+        "514th Flight Test Squadron",
+        "Hill Air Force Base"
+      ],
+      "noise_titles": [
+        "370th Flight Test Squadron",
+        "339th Flight Test Squadron",
+        "417th Flight Test Squadron",
+        "415th Flight Test Flight",
+        "413th Flight Test Squadron",
+        "419th Flight Test Squadron"
+      ],
+      "all_eight_paragraphs_match_canonical_source": true,
+      "all_supporting_facts_preserved_exactly": true,
+      "support_titles_match_source": true,
+      "support_context_order_preserved": true,
+      "two_supports_six_noise_eight_unique_paragraphs": true,
+      "noise_has_no_source_gold_title": true,
+      "no_full_answer_or_generated_title_alias_in_noise": true,
+      "all_four_begin_exports_match_prefix_order": true
+    }
+  ],
+  "limitations": [
+    "This is independent agent inspection of a sample, not 250-question human review, external fact checking or proof of semantic sufficiency.",
+    "Source-exact preservation and valid supporting-fact indices do not prove that every evidence paragraph is logically necessary, or that all distractors are semantically irrelevant.",
+    "Title-alias filtering is a deterministic conservative heuristic; short names, non-contiguous names, alternate transliterations, paraphrases, partial answers and indirect supporting relations can remain.",
+    "Reading study_test content for dataset quality control is disclosed here. No model performance or test-answer-based ranker parameter tuning was conducted by this reviewer.",
+    "No model calls, EM/F1 results, token costs, ranking gains or filtering performance were measured in this review."
+  ],
+  "final_content_observations": [
+    {
+      "question_id": "5ae4903855429913cc2044a0",
+      "split": "study_dev",
+      "observation": "Both Woodstock (film) and American Dream (film) explicitly say documentary film. Six noises discuss songs, an album, books and an artist; no obvious additional answer or direct contradiction observed."
+    },
+    {
+      "question_id": "5ae20e265542994d89d5b325",
+      "split": "study_dev",
+      "observation": "Mary MacLane nickname links to Kiernan's discussion of her disciple. All support retained; source Buttle/Butte typo disclosed as F05. Six noises do not obviously answer this relation."
+    },
+    {
+      "question_id": "5a8d18fb5542994ba4e3dbf2",
+      "split": "study_dev",
+      "observation": "Annie Duke's 2004 bracelet links to Epic Poker League's Commissioner role. Other poker noises contain relevant vocabulary but no obvious answer to this role question."
+    },
+    {
+      "question_id": "5ac259585542992f1f2b3868",
+      "split": "study_dev",
+      "observation": "Erik Watts paragraph names father Bill Watts; Bill paragraph states May 5, 1939. Other birth dates and Watts-related snippets do not obviously supply the requested father/date relation."
+    },
+    {
+      "question_id": "5ab8cd3d5542991b5579f009",
+      "split": "study_dev",
+      "observation": "Peter Gifford membership links to Midnight Oil's name being drawn out of a hat. Other bands and titles use overlapping vocabulary but no obvious target naming explanation."
+    },
+    {
+      "question_id": "5a87964c5542996e4f30885f",
+      "split": "study_test",
+      "observation": "Romans lists Niveda Thomas; the other support is titled Niveda Thomas and begins Nivetha Thomas, documenting a source name-spelling variant. Six other actress/film snippets do not obviously name the answer."
+    },
+    {
+      "question_id": "5abb2f2f554299232ef4a3d7",
+      "split": "study_test",
+      "observation": "Fosdick paragraph names Riverside Church; Riverside gives opening October 5, 1930. Long church biographies supply competing dates but no obvious target opening date."
+    },
+    {
+      "question_id": "5adc0644554299438c868d08",
+      "split": "study_test",
+      "observation": "Mary Jo Catlett links Pearl Gallagher and Mrs. Puff; Mrs. Puff gives debut 1999. Other Diff'rent Strokes snippets do not obviously give the target debut year."
+    },
+    {
+      "question_id": "5a77a9df55429967ab10521c",
+      "split": "study_test",
+      "observation": "Surprised by Joy names C. S. Lewis and Lewis paragraph gives full name and November 1898 birth. Other authors or November 1898 births are plausible distractors without the target author/book relation."
+    },
+    {
+      "question_id": "5a77ddb855429967ab1052d8",
+      "split": "study_test",
+      "observation": "Support gives tour artist, full name and debut album. After correction, noise no longer includes True Colors (concert tour); a source paragraph List of Beyonce live performances replaces it. Filtering metadata contains both official full name and Cyndi Lauper; no obvious shortened-answer mention remains in the six current noises."
+    },
+    {
+      "question_id": "5a8b20335542996c9b8d5fb3",
+      "split": "study_test",
+      "observation": "Hornets season names Muggsy Bogues; Bogues paragraph states shortest NBA player and Sting coach. Six basketball noises do not obviously supply that distinction."
+    },
+    {
+      "question_id": "5a7e08305542995f4f4023ab",
+      "split": "study_test",
+      "observation": "Al-Karaji circa 953 is earlier than Ikeda 1926; full answer is preserved despite transliteration/diacritic variation in title. No obvious name or birth-order answer in six noises."
+    },
+    {
+      "question_id": "5a7d7d895542995f4f402281",
+      "split": "study_test",
+      "observation": "Phil Dawson support points to Adam Vinatieri; Vinatieri explicitly states scoring 1,000 points with two teams. Text refers to the 2016 season and is used as a historical source snapshot, not a claim about the current oldest NFL player."
+    },
+    {
+      "question_id": "5ae49b705542995ad6573dbc",
+      "split": "study_test",
+      "observation": "Adolf Bestelmeyer is described as German; Germans paragraph provides Germany and Central Europe. Six noises include a German-cities article and nationality law snippets but do not state the complete requested origin. Nationality/ethnicity wording remains a source formulation limitation."
+    },
+    {
+      "question_id": "5a8ce88c55429941ae14df3b",
+      "split": "study_dev",
+      "observation": "James FitzJames support names mother Arabella Churchill, sister of 1st Duke of Marlborough; Churchill support maps title to John Churchill. Duke of Berwick noise repeats the mother relation but does not identify the requested brother, so it offers partial contextual overlap rather than the complete answer."
+    },
+    {
+      "question_id": "5a9057795542990a984935f7",
+      "split": "study_test",
+      "observation": "The Park links to The Secret World, which explicitly gives MMORPG genre. Other game snippets include partial genre vocabulary but not the target game relation; no obvious complete target answer."
+    },
+    {
+      "question_id": "5a7115475542994082a3e56d",
+      "split": "study_test",
+      "observation": "Lupita Nyong'o support gives Kenyan-Mexican identity/Hampshire; Force Awakens gives 2015 and cast. Six Hampshire-related noises do not obviously provide the target film."
+    },
+    {
+      "question_id": "5ae4db9c55429908b6326492",
+      "split": "study_test",
+      "observation": "2019 World Championships support names Khalifa International Stadium; stadium support states the final of 2011 AFC Asian Cup. Six athletics noises do not obviously provide that stadium/event answer. Historical future-tense wording is preserved as source-snapshot text."
+    },
+    {
+      "question_id": "5a728fbd5542992359bc30f8",
+      "split": "study_test",
+      "observation": "Schoolboy Crush film support identifies director Bryan Kocis/Bryan Phillips; Kocis support explicitly names Harlow Cuadra and Joseph Kerekes as convicted murderers. Other murder cases and similarly titled songs do not obviously answer the target relation."
+    },
+    {
+      "question_id": "5a8c4c625542995e66a475a1",
+      "split": "study_test",
+      "observation": "514th Flight Test Squadron support gives Hill Air Force Base; base support explains its namesake Major Ployer Peter Hill died test-flying a B-17 Flying Fortress prototype. All six noises concern other test units or aircraft, without obvious B-17 target answer."
+    }
+  ],
+  "final_script_sha256": {
+    "scripts/build_dataset.py": "a6a42f8e3666c6d181f43ab804b9b66d3d75bd44e80f6222547052e3abb17b94",
+    "scripts/common.py": "91edf826204b7859d113a43e80823be213a42fdac4b59b5aa7871bef914edfcc"
+  },
+  "final_data_file_sha256": {
+    "data/catalog/study_dev.jsonl": "0d9b494ce4227553d075d59c4d13ad2ac414229ccc45ba698fe09eb9f282536d",
+    "data/catalog/study_test.jsonl": "adb8d6e1c62fb277d9224586502a7b725b56010d622146d08d707192d0559600",
+    "data/gold/study_dev.jsonl": "e3c8da1ca3b9d0398e4c92e95810b0530eab0ec2b8d5f43bf7f14928e5007c3c",
+    "data/gold/study_test.jsonl": "41c917daf2054f62871e224c19e990153d22b9303e005c0e98f3812b2601aaec"
+  },
+  "final_manifest_sha256": "b7429410c16e7dc469cab6c0e14b636f86fd5297890ecaee49162075dc2ed3cc",
+  "excluded_historical_records": [
+    {
+      "question_id": "5a855ca15542992a431d1b12",
+      "reason": "source_question_evidence_mismatch",
+      "description": "The question requests other actresses, while the supplied support provides a co-star list without supporting that gender restriction.",
+      "absent_from_final_catalog_and_gold": true
+    },
+    {
+      "question_id": "5a8c8828554299653c1aa0ae",
+      "reason": "indirect_support_in_non_gold_document",
+      "description": "A non-gold paragraph, Baron Howard of Glossop, indirectly identifies the answer through an eldest-son relationship despite passing explicit-answer filtering.",
+      "absent_from_final_catalog_and_gold": true
+    },
+    {
+      "question_id": "5ac02d59554299294b218f3b",
+      "reason": "source_answer_target_mismatch",
+      "description": "The cause-of-death question has a long source answer including age and a whole clause; exclude rather than rewrite the original scoring target.",
+      "absent_from_final_catalog_and_gold": true
+    },
+    {
+      "question_id": "5ae1e4e2554299492dc91bab",
+      "reason": "source_answer_target_mismatch",
+      "description": "The question asks which club Michael Whitham managed, but the source answer is an entire club-description sentence; exclude rather than rewrite the scoring target.",
+      "absent_from_final_catalog_and_gold": true
+    }
+  ],
+  "whole_gold_annotation_sweep": {
+    "records_scanned": 250,
+    "method": "Machine-scan all current gold answers for more than six whitespace words, sentence-like keywords (is/are/was/were/he/she/they/his/her/died/became/because), or final period; reviewer checks flagged question/answer pairs. This is an annotation-format sweep, not full-paragraph semantic inspection of all 250 questions.",
+    "flagged_pairs_reviewed": 11,
+    "scan_timing": "After first three source-quality exclusions, before fourth exclusion of 5ae1e4e2554299492dc91bab.",
+    "only_additional_exclusion_recommended": "5ae1e4e2554299492dc91bab",
+    "not_excluded_examples": [
+      "drawing the name out of a hat answers a how question",
+      "score 1,000 points with two different teams answers an accomplishment question",
+      "shortest player ever to play in the National Basketball Association answers a distinction question",
+      "Abu Bakr full name is an entity name",
+      "Icahn Enterprises L.P., Dennis Potter. and GameStop Corp. are names or terminal punctuation, not irrelevant full-sentence answers"
+    ],
+    "new_model_tuning_or_model_results_used": false
+  },
+  "release_quality_report_observed": {
+    "status": "PASS",
+    "check_count": 18,
+    "scope": "Structural and source-fidelity checks only. No LLM results, EM/F1, or actual token usage."
+  },
+  "review_conclusion": "Final 20 sampled questions retain source support and candidate fidelity; no additional obvious critical construction issue found in these 20 after recorded fixes. Four problematic source/semantic records are excluded with reasons. Short-name leakage case is fixed. Residual semantic alias and annotation limitations remain; no whole-dataset semantic certification or model-performance claim is made."
+}

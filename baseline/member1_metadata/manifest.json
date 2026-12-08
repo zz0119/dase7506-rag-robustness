@@ -1,0 +1,83 @@
+{
+  "data_sha256": {
+    "data/catalog/study_dev.jsonl": "0d9b494ce4227553d075d59c4d13ad2ac414229ccc45ba698fe09eb9f282536d",
+    "data/catalog/study_test.jsonl": "adb8d6e1c62fb277d9224586502a7b725b56010d622146d08d707192d0559600",
+    "data/gold/study_dev.jsonl": "e3c8da1ca3b9d0398e4c92e95810b0530eab0ec2b8d5f43bf7f14928e5007c3c",
+    "data/gold/study_test.jsonl": "41c917daf2054f62871e224c19e990153d22b9303e005c0e98f3812b2601aaec",
+    "data/model/study_dev_d0.jsonl": "2cd7b2ba2acdbdfc5cd46323664df64f2c5d529ea608cc66da4773e8c370c74e",
+    "data/model/study_dev_d2.jsonl": "20ebe9884062d188c49b595b5f2f93bd8695c371415bf8890c3e4fb766adfa6f",
+    "data/model/study_dev_d4.jsonl": "82148204e299779d7b5769d599d4f45f6dbf5b797ae243bbcd7bd5cfd7fe2ce7",
+    "data/model/study_dev_d6.jsonl": "9d330e0dccc5f6fb4896abf80c3831c87ff1ea9aa4490710cff7d2de2f8a4c97",
+    "data/model/study_test_d0.jsonl": "0c3f5d09a8a039c85643bbc4f7e9d59b31240c0d026b41f425fa2c68debb5790",
+    "data/model/study_test_d2.jsonl": "6ac0ca6ea61655ea8c7186011dec21217ad8540254725e8672e227076d2d5d81",
+    "data/model/study_test_d4.jsonl": "7c1abac0df990b755d9361a91906e44632884d69e7f248b2e8c433f8445354f3",
+    "data/model/study_test_d6.jsonl": "a1a8472a44a0f019547f631327440f4d8e00706f439cf394ab7d18b0d32aad48",
+    "data/provenance.jsonl": "79aebd56705f0b55e34842743e13552d4dc7d26c653163c2597a02b787682aa5",
+    "data/selected_source_records.json": "ac5ff039b9037e2d12e4f72dde6fcc954b33bc47774ea54e9d71f74fbf8c9f80",
+    "data/splits/study_dev_ids.json": "532d2421c837ce5097672465649467dff5233e4272e30bfd6b4ba72ebfde93d6",
+    "data/splits/study_test_ids.json": "63a40a99372d47b4a058d5ea7a2e20cb86d1e36adf29a1e71167ac4adb0d9927",
+    "data/variants/study_dev.jsonl": "13982a918cdf8c0cdab8df647eb23aabcab96699312db1a3daa9633a0b00237e",
+    "data/variants/study_test.jsonl": "1c5602902beb2d39f2ee551a68540bde8e33adfb54e57f6929485a027e147211"
+  },
+  "dataset_version": "1.0.0",
+  "license": "CC-BY-SA-4.0 (source and derived data)",
+  "manual_excluded_questions": [
+    "5a855ca15542992a431d1b12",
+    "5a8c8828554299653c1aa0ae",
+    "5ac02d59554299294b218f3b",
+    "5ae1e4e2554299492dc91bab"
+  ],
+  "manual_exclusions_sha256": "bd7876653f8d4467cc1cb2086b95841e347d02cbce317a82d04fa0137630eb66",
+  "noise_counts": [
+    0,
+    2,
+    4,
+    6
+  ],
+  "noise_policy": "Same-question non-support paragraphs; normalized full answer and contained support-title aliases excluded; six selected by seeded SHA256 order.",
+  "retrieved_date": "2026-12-03",
+  "seed": 20261203,
+  "source_homepage": "https://hotpotqa.github.io/",
+  "source_parquet_sha256": "c20b638ca82b21d04fe12e14ff417ad05153d4d215a65de54497fca4e972f7c6",
+  "source_records": 7405,
+  "source_repo_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "source_snapshot_compressed_sha256": "f6ead6f5ad946371d0c0117188c7d40df669ceaad5fdf47216fb49bce0d54ef6",
+  "source_snapshot_sha256": "674e6c8b4e8c7e020ddd59b9b9b801966c663ae170d4e177a214b8c8c6439e7e",
+  "source_url": "https://huggingface.co/datasets/hotpotqa/hotpot_qa/resolve/1908d6afbbead072334abe2965f91bd2709910ab/distractor/validation-00000-of-00001.parquet",
+  "split_policy": "Seeded SHA256 question order; study_dev first, study_test next eligible; normalized questions, all selected paragraph titles and texts disjoint across splits.",
+  "splits": {
+    "study_dev": {
+      "catalog_paragraphs": 400,
+      "levels": {
+        "hard": 50
+      },
+      "max_paragraph_words": 443,
+      "mean_paragraph_words": 88.09,
+      "min_paragraph_words": 10,
+      "model_rows_four_levels": 200,
+      "position_variant_rows": 500,
+      "questions": 50,
+      "types": {
+        "bridge": 39,
+        "comparison": 11
+      }
+    },
+    "study_test": {
+      "catalog_paragraphs": 1600,
+      "levels": {
+        "hard": 200
+      },
+      "max_paragraph_words": 553,
+      "mean_paragraph_words": 87.95,
+      "min_paragraph_words": 8,
+      "model_rows_four_levels": 800,
+      "position_variant_rows": 2000,
+      "questions": 200,
+      "types": {
+        "bridge": 181,
+        "comparison": 19
+      }
+    }
+  },
+  "support_policy": "Two complete annotated support paragraphs, in original context order. All sentence facts retained."
+}

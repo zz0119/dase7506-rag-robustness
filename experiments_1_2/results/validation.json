@@ -1,0 +1,28 @@
+{
+  "dev": {
+    "questions": 3,
+    "variants": 20,
+    "successful": 20,
+    "errors": 0,
+    "config_id": "c28a486d66d4d063db571640758ad8216bb06d54356c16679c812f25e2584af3",
+    "max_input_tokens": 1955,
+    "max_output_tokens": 5,
+    "max_abs_usage_minus_preflight": 0,
+    "system_fingerprint": "b12973-59b716523",
+    "raw_sha256": "b7bce49fb51e2b7fe15cb4b3fb7dc4059d2525d46ab257aba227ddf9199ad505",
+    "scored_sha256": "6323076d356310a20ebe51a1fa9d5481f3e74b54342c900faa93e74c478ac40f"
+  },
+  "test": {
+    "questions": 200,
+    "variants": 2000,
+    "successful": 1996,
+    "errors": 4,
+    "config_id": "c28a486d66d4d063db571640758ad8216bb06d54356c16679c812f25e2584af3",
+    "max_input_tokens": 2204,
+    "max_output_tokens": 128,
+    "max_abs_usage_minus_preflight": 0,
+    "system_fingerprint": "b12973-59b716523",
+    "raw_sha256": "7911f412e861f80f1a5556b0050e3cbc8240eae2e5c635fc3b14ec7aa8f0282d",
+    "scored_sha256": "616f400ea0f0691183582e4bb4a1895aef0b0a0e14de5b51b578b98985d022b9"
+  }
+}

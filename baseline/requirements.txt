@@ -1,0 +1,3 @@
+# Inference, data preparation, testing and scoring use only Python standard library.
+# Python 3.10+, recommended 3.12. Pinned native runtime/model: scripts/setup_local.py.
+# Optional PDF report regeneration: reportlab.

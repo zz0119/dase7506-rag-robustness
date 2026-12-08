@@ -1,0 +1,12 @@
+{
+  "compared_files": 21,
+  "configuration": "Frozen canonical snapshot, seed20261203,50 study_dev/200 study_test,4 recorded manual exclusions",
+  "data_files": 18,
+  "download_conversion_roundtrip_canonical_bytes_equal": true,
+  "export_and_safe_prompt_records_checked": 2500,
+  "mismatches": [],
+  "rebuild_comparison": "byte-for-byte",
+  "scope": "No model invocation. Tests source conversion, deterministic reconstruction, all position exports and safe prompt rendering.",
+  "source_parquet_sha256": "c20b638ca82b21d04fe12e14ff417ad05153d4d215a65de54497fca4e972f7c6",
+  "status": "PASS"
+}

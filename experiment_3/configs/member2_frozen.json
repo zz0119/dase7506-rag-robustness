@@ -1,0 +1,39 @@
+{
+  "config_id": "52fd9a970207ccc92a0d26f07333963c2fe34d957783e5322146aee8c3a512a8",
+  "config": {
+    "model": "Qwen3-4B-Q4_K_M",
+    "model_file": "models/Qwen3-4B-Q4_K_M.gguf",
+    "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+    "model_revision": "bc640142c66e1fdd12af0bd68f40445458f3869b",
+    "runtime": {
+      "release": "b12973",
+      "executable": "runtime/llama-b12973/llama-server.exe",
+      "threads": 4,
+      "threads_batch": 4,
+      "context_size": 8192,
+      "port": 18766,
+      "gpu_layers": 0,
+      "enable_thinking": false,
+      "context_shift": false,
+      "parallel": 1
+    },
+    "generation": {
+      "temperature": 0,
+      "top_p": 1,
+      "top_k": 0,
+      "min_p": 0,
+      "repeat_penalty": 1,
+      "presence_penalty": 0,
+      "max_tokens": 128,
+      "seed": 20261204
+    }
+  },
+  "system_prompt": "Answer the question using only the reference passages. If the passages do not provide enough information, answer \"Cannot determine\". Return only the short answer, without explanation, citations, or an answer prefix.",
+  "frozen_utc": "2026-12-04T03:10:53.249356+00:00",
+  "development_summary_sha256": "6abb7590a35b9a0e85f4142500111316349dcd24f1e9581ddcf513beb0c4ee64",
+  "development_predictions_sha256": "74c5c6c8b50a201a82f4d68d878ce9949663870272ab03f89a7441b69e01b983",
+  "development_questions": 50,
+  "scoring_version": "hotpot-answer-v1-exact-original-normalization",
+  "runtime_executable_sha256": "fd2a127789a53b5e45139e0f590cff856a985c2b6abd19c2d6c5df35178309b3",
+  "note": "Selected before running the formal test set; no tuning on test labels."
+}

@@ -1,0 +1,47 @@
+{
+  "config_id": "4a9df3d3f90016f245171dab1e50b0d1bc79f43249dbadf485a786c2064c4913",
+  "design": {
+    "runtime": {
+      "gpu_device": "CUDA0: Tesla V100S-PCIE-32GB",
+      "model": "Qwen3-4B-Q4_K_M",
+      "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+      "model_revision": "bc640142c66e1fdd12af0bd68f40445458f3869b",
+      "member2_config_id": "52fd9a970207ccc92a0d26f07333963c2fe34d957783e5322146aee8c3a512a8",
+      "llama_cpp_release": "b12973",
+      "llama_server_sha256": "1ffabd84c8910a7c758c56b0ce493b34634845c230f0c0752027de2cde8da70d",
+      "server_build": "version: 1.1.0-dev (build 12973, commit 59b716523)",
+      "platform": "Linux-5.15.0-86-generic-x86_64-with-glibc2.35",
+      "cores": 80,
+      "backend": "CUDA",
+      "workers": 4,
+      "context_per_slot": 4096,
+      "cpu_threads": 4,
+      "system_prompt": "Answer the question using only the reference passages. If the passages do not provide enough information, answer \"Cannot determine\". Return only the short answer, without explanation, citations, or an answer prefix.",
+      "generation": {
+        "temperature": 0,
+        "top_p": 1,
+        "top_k": 0,
+        "min_p": 0,
+        "repeat_penalty": 1,
+        "presence_penalty": 0,
+        "max_tokens": 128,
+        "seed": 20261204
+      },
+      "thinking": false,
+      "cache_prompt": false,
+      "scoring_version": "hotpot-answer-v1-exact-original-normalization",
+      "chat_template_sha256": "ec8f439daaf5791f1da8686759109efa3f5ff5698cd407018a9f96a739c28fae"
+    },
+    "bm25": {
+      "k1": 1.2,
+      "b": 0.75
+    },
+    "source_manifest_sha256": "9eb288d4e515e5d03b48857fa2d00e36be473cc6ec98074a0993d7a4ea423a4b",
+    "methods_sha256": "86bd52419ecb5bea8338f99873984d3afd080fa27a81022d4b64102d74af0a4d",
+    "runner_sha256": "eeb74372561cdf5ce5a559dbc4d7c4a1457f0dcee0e9c8f674958825fb3c7484"
+  },
+  "phase": "smoke",
+  "expected": 12,
+  "unique_requests": 8,
+  "test_k": null
+}

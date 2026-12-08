@@ -1,0 +1,27 @@
+{
+  "k": 3,
+  "options": {
+    "2": {
+      "n": 150,
+      "em": 0.36,
+      "f1": 0.4315805344081206,
+      "complete_support_rate": 0.42,
+      "mean_input_tokens": 347.56666666666666,
+      "mean_total_tokens": 352.67333333333335,
+      "errors": 0
+    },
+    "3": {
+      "n": 150,
+      "em": 0.3333333333333333,
+      "f1": 0.4492929292929293,
+      "complete_support_rate": 0.5866666666666667,
+      "mean_input_tokens": 493.1933333333333,
+      "mean_total_tokens": 498.00666666666666,
+      "errors": 0
+    }
+  },
+  "config_id": "4a9df3d3f90016f245171dab1e50b0d1bc79f43249dbadf485a786c2064c4913",
+  "frozen_utc": "2026-12-05T05:43:11.310258+00:00",
+  "selection": "Highest mean dev F1; ties use fewer mean total tokens, then smaller k.",
+  "dev_scored_sha256": "eb6c53bb6f79d80ecc6f46aaf2fec2622c0e9ea0c4ceff2136f39138bbdd37e2"
+}

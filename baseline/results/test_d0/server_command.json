@@ -1,0 +1,32 @@
+{
+  "argv": [
+    "D:\\HuaweiMoveData\\Users\\86183\\Documents\\ChatGPT\\Dase_7506\\member2_handoff\\runtime\\llama-b12973\\llama-server.exe",
+    "-m",
+    "D:\\HuaweiMoveData\\Users\\86183\\Documents\\ChatGPT\\Dase_7506\\member2_handoff\\models\\Qwen3-4B-Q4_K_M.gguf",
+    "--alias",
+    "Qwen3-4B-Q4_K_M",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18766",
+    "-c",
+    "8192",
+    "-t",
+    "4",
+    "-tb",
+    "4",
+    "-ngl",
+    "0",
+    "--parallel",
+    "1",
+    "--jinja",
+    "--chat-template-kwargs",
+    "{\"enable_thinking\":false}",
+    "--reasoning-budget",
+    "0",
+    "--no-context-shift",
+    "--no-cache-prompt",
+    "--no-warmup"
+  ],
+  "executable_sha256": "fd2a127789a53b5e45139e0f590cff856a985c2b6abd19c2d6c5df35178309b3"
+}

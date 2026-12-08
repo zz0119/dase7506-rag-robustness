@@ -1,0 +1,16 @@
+{
+  "command": [
+    "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1203-760-0_26.1203.760.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "exit_code": 0,
+  "tests_run": 6,
+  "status": "PASS",
+  "output": "test_config_identity_is_sensitive (test_baseline.BaselineTests.test_config_identity_is_sensitive) ... ok\ntest_different_variants_not_collapsed_by_question (test_baseline.BaselineTests.test_different_variants_not_collapsed_by_question) ... ok\ntest_missing_predictions_use_full_denominator (test_baseline.BaselineTests.test_missing_predictions_use_full_denominator) ... ok\ntest_official_metric_edge_cases (test_baseline.BaselineTests.test_official_metric_edge_cases) ... ok\ntest_prompt_whitelist (test_baseline.BaselineTests.test_prompt_whitelist) ... ok\ntest_reject_role_leak_in_paragraph (test_baseline.BaselineTests.test_reject_role_leak_in_paragraph) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.080s\n\nOK\n",
+  "scope": "Offline behavioral tests, separate from actual model inference records."
+}

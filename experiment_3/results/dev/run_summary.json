@@ -1,0 +1,12 @@
+{
+  "config_id": "4a9df3d3f90016f245171dab1e50b0d1bc79f43249dbadf485a786c2064c4913",
+  "phase": "dev",
+  "n": 600,
+  "unique_requests": 515,
+  "identical_prompt_reuses": 85,
+  "errors": 1,
+  "wall_seconds": 136.7360357120633,
+  "raw_sha256": "b3b8dd03ec443b392720f80a2111cd9f199150a3e83419b863b68eb315445028",
+  "scored_sha256": "eb6c53bb6f79d80ecc6f46aaf2fec2622c0e9ea0c4ceff2136f39138bbdd37e2",
+  "finished_utc": "2026-12-05T05:43:11.308877+00:00"
+}
